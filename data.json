@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-19T11:31:16.984358Z",
+    "updated": "2026-12-20T11:40:22.522284Z",
     "range_label": "8 недель"
   },
   "kpi": {
-    "new_week": 276,
+    "new_week": 277,
     "new_week_delta_pct": 0,
     "total": 400,
     "academic": 0,
@@ -98,9 +98,9 @@
         0,
         0,
         0,
-        2,
-        19,
-        70
+        3,
+        22,
+        67
       ],
       "kya": [
         0,
@@ -108,9 +108,9 @@
         0,
         0,
         0,
-        2,
-        14,
-        26
+        7,
+        10,
+        24
       ],
       "token": [
         0,
@@ -118,9 +118,9 @@
         0,
         0,
         0,
-        10,
-        44,
-        109
+        13,
+        48,
+        104
       ],
       "agcom": [
         0,
@@ -128,9 +128,9 @@
         0,
         0,
         0,
-        11,
-        25,
-        52
+        7,
+        33,
+        46
       ],
       "reg": [
         0,
@@ -172,43 +172,43 @@
       "term": "Agent governance",
       "topic": "agmgmt",
       "def": "Правила, мандаты и контроль автономных агентов, подотчётность.",
-      "mentions": 746
+      "mentions": 736
     },
     {
       "term": "Agentic commerce (агентная коммерция)",
       "topic": "agcom",
       "def": "Модель, где ИИ-агенты сами ищут, сравнивают, торгуются и покупают за человека.",
-      "mentions": 245
+      "mentions": 243
     },
     {
       "term": "ЦФА (цифровые финансовые активы)",
       "topic": "token",
       "def": "Правовая форма токена в РФ (259-ФЗ): денежные и эмиссионные права.",
-      "mentions": 174
+      "mentions": 178
     },
     {
       "term": "RWA (real-world assets)",
       "topic": "token",
       "def": "Токенизированные реальные активы — облигации, фонды, недвижимость, private credit.",
-      "mentions": 166
-    },
-    {
-      "term": "AP2 (Agent Payments Protocol)",
-      "topic": "agcom",
-      "def": "Протокол Google для авторизации платежей агентов; использует x402.",
-      "mentions": 122
+      "mentions": 165
     },
     {
       "term": "KYA (Know Your Agent)",
       "topic": "kya",
       "def": "Верификация ИИ-агента перед доступом и оплатой: идентичность, мандат, лимиты, аудит.",
-      "mentions": 119
+      "mentions": 118
+    },
+    {
+      "term": "AP2 (Agent Payments Protocol)",
+      "topic": "agcom",
+      "def": "Протокол Google для авторизации платежей агентов; использует x402.",
+      "mentions": 118
     },
     {
       "term": "x402",
       "topic": "agcom",
       "def": "Открытый протокол Coinbase: агент мгновенно платит стейблкоином за один HTTP-запрос.",
-      "mentions": 117
+      "mentions": 114
     },
     {
       "term": "Loyalty OS",
@@ -220,7 +220,7 @@
       "term": "Токенизация",
       "topic": "token",
       "def": "Перенос права на актив в цифровую запись в реестре, которой можно управлять программно.",
-      "mentions": 53
+      "mentions": 55
     },
     {
       "term": "KYC (Know Your Customer)",
@@ -232,7 +232,7 @@
       "term": "УЦП (утилитарные цифровые права)",
       "topic": "token",
       "def": "«Полезное» цифровое право (товар/услуга/доступ) через инвестплатформы.",
-      "mentions": 44
+      "mentions": 45
     },
     {
       "term": "Stablecoin (стейблкоин)",
@@ -250,7 +250,7 @@
       "term": "A2A (Agent-to-Agent)",
       "topic": "agmgmt",
       "def": "Протокол взаимодействия агентов между собой.",
-      "mentions": 23
+      "mentions": 22
     },
     {
       "term": "MCP (Model Context Protocol)",
@@ -265,15 +265,15 @@
       "mentions": 16
     },
     {
-      "term": "ACP (Agentic Commerce Protocol)",
-      "topic": "agcom",
-      "def": "Формирующийся протокол агентной коммерции.",
-      "mentions": 11
-    },
-    {
       "term": "Audit-log",
       "topic": "kya",
       "def": "Неизменяемый журнал действий агента для подотчётности.",
+      "mentions": 10
+    },
+    {
+      "term": "ACP (Agentic Commerce Protocol)",
+      "topic": "agcom",
+      "def": "Формирующийся протокол агентной коммерции.",
       "mentions": 10
     },
     {
@@ -292,7 +292,7 @@
   "materials": [
     {
       "id": "m5645aa26",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "title": "What Is Agentic Commerce — AI Agents Explained | Mark Cijo — AI agent implementation consultant",
       "summary": "# What Is Agentic Commerce\nAgentic commerce is an emerging paradigm where AI agents act on behalf of consumers and businesses to autonomously discover products, compare options, negotiate prices, make purchasing decisions, and manage post-purchase activities. Instead of humans ma",
       "url": "https://markcijo.ai/learn/what-is-agentic-commerce",
@@ -304,7 +304,7 @@
     },
     {
       "id": "m39decde1",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "title": "What Is Agentic Commerce? | GEO Glossary | Presenc AI",
       "summary": "# What Is Agentic Commerce?\nIn agentic commerce, the user states a goal (for example, \"find me a standing desk under $500 that ships within two weeks and has good reviews for durability\") and an AI agent handles the rest: searching retailers, parsing product pages, evaluating rev",
       "url": "https://presenc.ai/glossary/agentic-commerce",
@@ -316,7 +316,7 @@
     },
     {
       "id": "m6c112e05",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "title": "What is agentic commerce? AI agents that shop and sell",
       "summary": "# What is agentic commerce?\nAgentic commerce is shopping in which AI agents do part of the work of buying and selling. An agent acting for the shopper can find, compare and buy products. An agent acting for the retailer can answer questions, recommend products and guide the shopp",
       "url": "https://www.digitalgenius.com/glossary/agentic-commerce",
@@ -327,11 +327,11 @@
       "saved": false
     },
     {
-      "id": "m2125b8ee",
-      "date": "2026-12-19",
-      "title": "Agentic Commerce: How AI Agents Buy for Customers (2026",
-      "summary": "# What Is Agentic Commerce?\nAgentic commerce refers to an approach to digital commerce where AI agents can do product research, product comparisons, price and policy evaluation, recommend a course of action, and, more importantly, carry out transactional actions on behalf of the ",
-      "url": "https://almcorp.com/agentic-commerce-how-ai-agents-are-now-shopping-comparing-and-buying-for-customers",
+      "id": "m0fc5c924",
+      "date": "2026-12-20",
+      "title": "Agentic Commerce | CDP.com",
+      "summary": "Agentic commerce is buying conducted by software agents, from both directions: on the customer’s side, AI agents discover, evaluate, and increasingly purchase on the customer’s behalf; on the merchant’s side, autonomous agents adjust pricing, merchandising, promotions, and post-p",
+      "url": "https://cdp.com/glossary/agentic-commerce",
       "topic": "agcom",
       "region": "g",
       "source_type": "industry",
@@ -339,11 +339,971 @@
       "saved": false
     },
     {
-      "id": "m0fc5c924",
+      "id": "m63cb9d99",
+      "date": "2026-12-20",
+      "title": "Agentic Commerce: How AI Agents Change Online Shopping",
+      "summary": "# What is Agentic Commerce\n## Definition and Core Concepts\nThe difference between agentic commerce and standard chatbots lies in execution. A chatbot might answer whether a product is in stock. An AI agent scours a catalogue, finds the specific item, and recommends similar produc",
+      "url": "https://www.cisin.com/coffee-break/agentic-commerce-development-how-ai-agents-are-changing-online-shopping.html",
+      "topic": "agcom",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m0b54137d",
+      "date": "2026-12-20",
+      "title": "What Is Agentic Commerce? Definition & Examples | Swap",
+      "summary": "Glossary\n\n# Agentic Commerce\n\nAgentic commerce is a model of online retail in which AI agents act on behalf of shoppers and brands - discovering products, comparing options, negotiating, and completing purchases autonomously. Instead of a person browsing a storefront, an agent tr",
+      "url": "https://www.swap-commerce.com/glossary/agentic-commerce",
+      "topic": "agcom",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m02deaafc",
+      "date": "2026-12-20",
+      "title": "Understanding the Tokenization of Real-World Assets (RWA) | PPTX",
+      "summary": "- 4\\. Defining RWA Tokenization Real-worldassets refer to tangible assets with intrinsic value, such as real estate, art, commodities, or even private equity. Tokenization, in this context, is the process of converting these physical assets into digital tokens, each representing ",
+      "url": "https://www.slideshare.net/slideshow/understanding-the-tokenization-of-real-world-assets-rwa/273195777",
+      "topic": "token",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mf577f64f",
+      "date": "2026-12-20",
+      "title": "Real-World Asset (RWA) Tokenization Definition",
+      "summary": "# What is Real-World Asset (RWA) Tokenization?\nThis involves issuing a blockchain-based digital token (often a security token or a tokenized fund share) that is cryptographically linked to the economic value and legal rights of the underlying asset. The core mechanism involves us",
+      "url": "https://chainscorelabs.com/glossary/institutional-defi-and-rwa-architecture/institutional-liquidity-and-settlement/real-world-asset-rwa-tokenization",
+      "topic": "token",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m709c2173",
+      "date": "2026-12-20",
+      "title": "What is RWA Tokenization ? | Liminal Custody",
+      "summary": "# Key Takeaways\n- RWA tokenization is the process of converting real-world assets into digital tokens on a blockchain.\n- This allows for easier buying, selling, and fractional ownership of assets that were previously illiquid.\n- RWA tokenization offers several benefits, including",
+      "url": "https://www.liminalcustody.com/knowledge-center/what-is-rwa-tokenization",
+      "topic": "token",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m395a4628",
+      "date": "2026-12-20",
+      "title": "RWA Tokenization - Real-World Assets Explained [year]",
+      "summary": "# What Is RWA Tokenization, and How Does It Work?\n## Tokenizing Real-World Assets\n### The Tokenization Process\nTokenizing a real-world asset involves key processes that ensure proper representation of value and ownership. The procedure is as follows:\n\nAsset Acquisition and Custod",
+      "url": "https://dailyforex.com/forex-articles/rwa-tokenization/232463",
+      "topic": "token",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m07f83338",
+      "date": "2026-12-20",
+      "title": "Real-World Assets (RWA) Tokenization, Meaning, Benefits, Types",
+      "summary": "# Types of Real-World Assets (RWA) Being Tokenized\n  - Physical assets like real estate, gold, oil, and other commodities are increasingly being tokenized.\n  - In this case, the actual asset is stored securely offline (off-chain), while tokens on the blockchain represent ownershi",
+      "url": "https://vajiramandravi.com/current-affairs/real-world-assets-rwa-tokenization",
+      "topic": "token",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m6ac333ba",
+      "date": "2026-12-20",
+      "title": "Real-World Asset (RWA) tokenization | Quecko",
+      "summary": "# Real-World Asset (RWA) tokenization\nAt its core, real-world asset tokenization is the process of converting tangible and intangible assets, such as real estate, equities, bonds, commodities, or even fine art into digital assets that exist on a blockchain. These tokenized real-w",
+      "url": "https://quecko.com/blog/real-world-asset-rwa-tokenization",
+      "topic": "token",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mcb4b29a9",
+      "date": "2026-12-20",
+      "title": "What Is Know Your Agent (KYA)? AI Agent Verification | Socure",
+      "summary": "# What is know your agent (KYA)? How to verify AI agents\n## The Four Questions KYA Must Verify\n| Question | What answers it | Evidence without a credential | What Agent Credential adds |\n|---|---|---|---|\n| Is it an agent? | Agent Detection | Device, network, and behavioral signa",
+      "url": "https://www.socure.com/blog/know-your-agent",
+      "topic": "kya",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m71d4781d",
+      "date": "2026-12-20",
+      "title": "How Know Your Agent (KYA) Verification Works",
+      "summary": "- Know Your Agent (KYA) verifies AI agent identities, permissions, and behavior to help prevent unauthorized actions and fraud.\n- Unlike traditional KYC, which focuses on human identity, KYA requires continuous verification throughout an agent’s activity.\n- Cryptographic signatur",
+      "url": "https://indatalabs.com/blog/know-your-agent-ai",
+      "topic": "kya",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mdf2d63f3",
+      "date": "2026-12-20",
+      "title": "Know Your Agent (KYA) Guide: Verifying AI Agents",
+      "summary": "# Key takeaways\n- KYA is a practice, not a standard. The term is vendor-driven and has no agreed definition; build it from standard building blocks and avoid locking into one proprietary agent identity.\n- Verify four things, separately. Who operates the agent, which agent instanc",
+      "url": "https://nhimg.org/know-your-agent-guide",
+      "topic": "kya",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mab340559",
+      "date": "2026-12-20",
+      "title": "Agent Verification (KYA) for AI Agents | Trulioo",
+      "summary": "# Verify AI Agents and What They’re Authorized to Do\nTrulioo's Know Your Agent (KYA) program verifies the business behind an AI agent, fingerprints the agent's code, and records what the agent is authorized to do. The result is a verifiable Digital Agent Passport — complete with ",
+      "url": "https://www.trulioo.com/products/kya-verification",
+      "topic": "kya",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m5cf8318f",
+      "date": "2026-12-20",
+      "title": "Know Your Agent (KYA): Definition | Meelo",
+      "summary": "# Know Your Agent (KYA): verifying agents, mandated agents and intermediaries\nMin\n\n•\n\n03.08.2026\n\nIn short: Know Your Agent (KYA) refers to the verification of the agents, mandated agents and intermediaries who act on behalf of a third party: distributors, brokers, introducers, m",
+      "url": "https://contact@getmeelo.com/en/articles-blogs/know-your-agent-definition",
+      "topic": "kya",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mf77bf43a",
+      "date": "2026-12-20",
+      "title": "Know Your Agent (KYA): A Verification Framework for AI Agents - Very",
+      "summary": "# Know Your Agent (KYA): A Verification Framework for AI Agents\n## What is Know Your Agent (KYA)?\nWhile traditional identity systems focus on validating human identities, KYA focuses on establishing trust, accountability, and authorization for AI agents operating on behalf of use",
+      "url": "https://very.org/blog/kya-know-your-agent",
+      "topic": "kya",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mecc38773",
+      "date": "2026-12-20",
+      "title": "AP2 and x402 - AP2 - Agent Payments Protocol Documentation",
+      "summary": "# AP2 and x402¶\n## Payment Agnosticism and Future-Proof Design¶\nAP2 is an open, interoperable protocol specifically engineered to enable AI agents to securely interact and complete payments autonomously. A core principle of AP2 is its payment-method-agnostic and future-proof desi",
+      "url": "https://ap2-protocol.org/topics/ap2-and-x402",
+      "topic": "agcom",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m17e51402",
+      "date": "2026-12-20",
+      "title": "x402 vs AP2: differences & adoption",
+      "summary": "# x402 vs Agent Payments Protocol (AP2)\nAP2 and x402 stack across authorization and settlement: AP2 `v0.2` signs user Checkout Mandate and Payment Mandate SD-JWTs, whereas x402 settles inline requests via `PAYMENT-REQUIRED`, `PAYMENT-SIGNATURE`, and `POST /settle`. [\\[4\\]](#ref-4",
+      "url": "https://agenticweb.wiki/compare/x402-vs-ap2",
+      "topic": "agcom",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m989e6b3b",
+      "date": "2026-12-20",
+      "title": "Google's Agent Payments Protocol (AP2) Explained",
+      "summary": "# Google's Agent Payments Protocol (AP2): How v0.2 Works\n## Payment-method agnostic, with a card-first reality\n### Where x402 fits\nCrypto support came through a separate piece: the A2A x402 extension, now at google-agentic-commerce/a2a-x402, which Google's 2025 announcement said ",
+      "url": "https://cryptocadet.io/guides/agent-payments-protocol-google",
+      "topic": "agcom",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m1be2c4b0",
+      "date": "2026-12-20",
+      "title": "Introducing the Agent Payments Protocol – AP2 Lab - Agent 支付协议中文社区",
+      "summary": "# Introducing the Agent Payments Protocol\n## Key capabilities\n### Programmable settlement with x402\nx402 is Coinbase’s stablecoin payment protocol. As an external settlement rail, it can carry within AP2 scenarios:\n- Deterministic payment flows such as deposits, milestone release",
+      "url": "https://ap2lab.com/en/docs/introduction",
+      "topic": "agcom",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m15133857",
+      "date": "2026-12-20",
+      "title": "AP2 vs x402: How Do AI Agents Pay?",
+      "summary": "Two open protocols answer them. AP2, the Agent Payments Protocol started by Google, answers the first: it produces signed, verifiable evidence of what the user approved. x402, created by Coinbase, answers the second: it lets a client pay for a resource over HTTP, with a 402 respo",
+      "url": "https://www.edenai.co/post/ap2-vs-x402-ai-agent-payments",
+      "topic": "agcom",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mc7bbca23",
+      "date": "2026-12-20",
+      "title": "AP2 x402: 5 AI Agent Payments Shifts - agentpaytrend.com",
+      "summary": "# AP2 x402: 5 AI Agent Payments Shifts\n- AP2 decomposes a user’s intent into three cryptographic contracts: `Intent Mandate`, `Cart Mandate`, and `Payment Mandate`.\n- x402 embeds payment requirements and signatures directly into HTTP response headers, settling USDC per API call.\n",
+      "url": "https://agentpaytrend.com/ap2-x402-ai-agent-payments-shifts",
+      "topic": "agcom",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mfc7225ff",
+      "date": "2026-12-20",
+      "title": "Agentic AI Governance - Framework, Playbook, Best Practices",
+      "summary": "# Agentic AI governance: turning policy into evidence about every agent\n## What an agentic AI governance framework covers\n### Policies written as rules you can test\nGovernance has to turn each obligation into a rule that an agent’s behavior can be checked against, with the scope ",
+      "url": "https://www.vijil.ai/learn/agentic-ai-governance",
+      "topic": "agmgmt",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mc1e0bf0d",
+      "date": "2026-12-20",
+      "title": "What are the core components of an AI agent governance framework?",
+      "summary": "# What are the core components of an AI agent governance framework?\nAcross the frameworks enterprises are actually adopting, five components keep showing up:\n- A responsible-AI policy foundation: the principles and risk appetite that everything else enforces.\n- A centralized agen",
+      "url": "https://www.linkedin.com/pulse/what-core-components-ai-agent-governance-framework-atul-yadav-tjejc",
+      "topic": "agmgmt",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mb7c3fbac",
+      "date": "2026-12-20",
+      "title": "ai agent governance: frameworks for responsible agents",
+      "summary": "# Ai Agent Governance: Frameworks for Responsible Agents\n## Core components of an ai agent governance framework\nCore components include policy definitions that set acceptable behaviors, privacy constraints, and escalation paths; risk management that identifies threats like data l",
+      "url": "https://ai-agent-ops.com/ai-agent-basics/ai-agent-governance",
+      "topic": "agmgmt",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m770509d9",
+      "date": "2026-12-20",
+      "title": "AI Agent Governance Framework | Encryption Consulting",
+      "summary": "# AI Agent Governance Framework: Identity, Authorization, Policy, and Accountability\nThis piece lays out a complete AI agent governance framework built on eight concrete components: defined roles, a complete agent inventory, owner mapping, approval thresholds, privileged action c",
+      "url": "https://www.encryptionconsulting.com/ai-agent-governance-framework",
+      "topic": "agmgmt",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m26991e0c",
+      "date": "2026-12-20",
+      "title": "AI Agent Governance Framework | Alignbase Blog",
+      "summary": "# AI Agent Governance Framework\n## AI Agent Governance Framework at a Glance\n1. Charter, scope, and decision rights\n2. Agent inventory, ownership, and classification\n3. Identity, authorization, and delegated authority\n4. Context, Skills, Memory, and data governance\n5. Tool, actio",
+      "url": "https://alignbase.com/blogs/ai-agent-governance-framework",
+      "topic": "agmgmt",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m8dddbeb8",
+      "date": "2026-12-20",
+      "title": "AI Agent Governance Framework for Operations",
+      "summary": "# AI Agent Governance Framework for Business Operations\n## What is an AI agent governance framework?\n- Owner: the named business leader accountable for the agent’s outcomes.\n- Scope: the process, task, user group, data, and systems the agent can touch.\n- Risk tier: the level of p",
+      "url": "https://cogniver.com/insights/ai-agent-governance-framework",
+      "topic": "agmgmt",
+      "region": "g",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m003ddbbb",
+      "date": "2026-12-20",
+      "title": "How Blockchain Is Transforming Customer Loyalty Programs | Webopedia",
+      "summary": "While effective, traditional loyalty programs come with clear limitations. Points often expire, redemption options are restricted, and even the most loyal customers remain locked into a single company’s ecosystem.\n\nBlockchain technology is beginning to challenge this model. By in",
+      "url": "https://www.webopedia.com/crypto-gambling/casinos/guides/tokenized-customer-loyalty-programs-explained",
+      "topic": "agmgmt",
+      "region": "w",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m9739ed90",
+      "date": "2026-12-20",
+      "title": "What is a Tokenized Loyalty Economy in Web3 - FinanceFeeds",
+      "summary": "# Key Takeaways\n- Tokenized loyalty uses blockchain instead of traditional point systems.\n- Rewards are issued as digital tokens stored in wallets.\n- Users gain real ownership of their loyalty assets.\n- Smart contracts automate earning and redemption rules.\n- Tokens can unlock pe",
+      "url": "https://financefeeds.com/what-is-a-tokenized-loyalty-economy-in-web3",
+      "topic": "token",
+      "region": "w",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m54561906",
+      "date": "2026-12-20",
+      "title": "Tokenized loyalty programs: Unlock 2025's Growth",
+      "summary": "# Why Brands Are Rethinking Customer Rewards\nTokenized loyalty programs are converting traditional points into digital assets on a blockchain. Instead of siloed rewards that expire, customers get tokens they truly own, can trade, and use across multiple brands. This shift gives c",
+      "url": "https://avanti3.com/tokenized-loyalty-programs-guide",
+      "topic": "token",
+      "region": "w",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m9e30f3bf",
+      "date": "2026-12-20",
+      "title": "Blockchain in Loyalty Programs: Tokenized Cashback with Instant Liquidity",
+      "summary": "# The Challenge: Stagnant Cashback is a Costly Liability\nInstead of issuing proprietary 'points,' you issue a branded, digital asset—a loyalty token—on a secure, public blockchain. This transforms a static liability into a dynamic, programmable asset. Key technical enablers inclu",
+      "url": "https://chainscorelabs.com/en/use-cases/e-commerce-and-web3-payment-gateways/loyalty-and-rewards-tokenization/tokenized-cashback-with-instant-liquidity",
+      "topic": "token",
+      "region": "w",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m5b453e5e",
+      "date": "2026-12-20",
+      "title": "How Top Brands Use Blockchain Advertising: Real Results from 2025",
+      "summary": "# How Top Brands Use Blockchain Advertising: Real Results from 2025\n## Loyalty Programs with Tokenized Rewards\n### Loyyal’s Blockchain-as-a-Service for loyalty tracking\nLoyyal uses Hyperledger Fabric blockchain to create what they call the “Internet of Loyalty®”. This enables con",
+      "url": "https://www.connectmediaagency.com/blockchain-advertising",
+      "topic": "token",
+      "region": "w",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m39dc3d78",
+      "date": "2026-12-20",
+      "title": "Loyalty Programs on the Blockchain: Tokenized Rewards",
+      "summary": "# Blockchain infrastructure for loyalty systems\n## Token standards and protocol selection\nChoosing between ERC-20, ERC-721, or ERC-1155 isn’t technical trivia. It shapes what your program can do. ERC-20 tokens work well for fungible loyalty points where every token is identical. ",
+      "url": "https://www.jasminedirectory.com/blog/loyalty-programs-on-the-blockchain-tokenized-rewards",
+      "topic": "token",
+      "region": "w",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mabf5ff76",
+      "date": "2026-12-20",
+      "title": "RWA Tokenization 2025 — Real‑World Asset Trends and the Future of Tokenized Finance",
+      "summary": "# RWA Tokenization 2025 — Real‑World Asset Trends and the Future of Tokenized Finance\n* Real estate is sometimes called the best example of tokenization, although it is still very new, with a market value of less than $1 billion worldwide. But experimental programs in Dubai and S",
+      "url": "https://www.publish0x.com/tokenization-rwa/rwa-tokenization-2025-real-world-asset-trends-and-the-future-xvpwxzj",
+      "topic": "token",
+      "region": "w",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m264bfa74",
+      "date": "2026-12-20",
+      "title": "Asset Tokenization Platform | Blocsys",
+      "summary": "# Asset Tokenization Platform\n## End-to-End Blockchain-Powered Tokenization\n#### Compliant Security Token Issuance\n\nConverts ownership of real-world assets — commercial real estate, private equity, infrastructure, private credit, and commodities — into fully compliant ERC-3643 se",
+      "url": "https://blocsys.com/asset-tokenization-platform",
+      "topic": "token",
+      "region": "w",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mb7b25ec9",
+      "date": "2026-12-20",
+      "title": "RWA Tokenization Use Cases in 2026: Transforming Real-World Assets Through Blockchain: By Sukhchain Singh",
+      "summary": "From tokenized U.S. Treasury bills and fractionalized real estate to private credit, commodities, and intellectual property, blockchain-based asset tokenization is reshaping how value is issued, traded, settled, and managed worldwide.\n\nAs regulatory frameworks mature across regio",
+      "url": "https://www.finextra.com/blogposting/31693/rwa-tokenization-use-cases-in-2026-transforming-real-world-assets-through-blockchain",
+      "topic": "token",
+      "region": "w",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "me9b614f1",
+      "date": "2026-12-20",
+      "title": "Real-World Asset Tokenization: Regulation, Liquidity And Institutional Adoption » Dubai Crypto Insider",
+      "summary": "# Real-World Asset Tokenization 2026\nThe question today is not “Can we tokenize assets?” but “Can we operationalize and scale them in regulated markets?”\n| Jurisdiction | Approach | Focus |\n|---|---|---|\n| UAE | Activity-based | Market conduct + custody |\n| EU | Securities-based ",
+      "url": "https://dubaicryptoinsider.com/real-world-asset-tokenization-2026",
+      "topic": "token",
+      "region": "w",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m6b5e028e",
+      "date": "2026-12-20",
+      "title": "Tokenization Regulations: US, EU vs UAE-Singapore Corridor",
+      "summary": "# Key Takeaways\n- No single leader dominates tokenization regulation in 2026—the US, EU, and UAE–Singapore corridor each controls different aspects of the global ecosystem.\n- The EU (via MiCA) leads in structured, compliance-first frameworks, while the US drives innovation but fa",
+      "url": "https://www.solulab.com/tokenization-regulation-us-eu-uae-singapore",
+      "topic": "reg",
+      "region": "w",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m18b4d4e2",
+      "date": "2026-12-20",
+      "title": "Real World Asset Tokenization: What and Why in 2026 | CoinIQ | CoinIQ",
+      "summary": "# Real World Asset Tokenization: What It Is, Why It's Exploding, and What to Watch in 2026\n## Why Is RWA Tokenization Growing So Fast?\nRegulatory clarity improving in key jurisdictions. The EU's MiCA framework, updates to U.S. securities guidance, and progressive approaches in Si",
+      "url": "https://www.coiniq.io/posts/real-world-asset-tokenization-what-it-is-why-its-exploding-and-what-to-watch-in-2026",
+      "topic": "token",
+      "region": "w",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m60fc2971",
+      "date": "2026-12-20",
+      "title": "Agentic payments in the Middle East, Asia and Europe | AgntPymt",
+      "summary": "# Asia: begin with a specific Singapore workflow\nMAS publishes the Payment Services Act framework, licensing guidance and notices for payment service providers. Map the proposed activity and each provider’s role against the relevant requirements before making claims about availab",
+      "url": "https://agntpymt.com/blog/agentic-payments-middle-east-asia-europe",
+      "topic": "agmgmt",
+      "region": "w",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "ma187c5e8",
+      "date": "2026-12-20",
+      "title": "EPAA starts work on agentic commerce rules | Agentic Finance",
+      "summary": "Regulation & Policy\n\n# An Asia payments group starts writing rules for agentic commerce\n\nA 12-month working group across six Asian markets aims at policy recommendations for an APEC submission in 2027.\n\n· 1 min read · Source: CFOtech Australia (opens in a new tab)\n\nThe Agentic Ca",
+      "url": "https://agentic-finance.live/live/news/epaa-agentic-commerce-working-group",
+      "topic": "agcom",
+      "region": "w",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m96058c96",
+      "date": "2026-12-20",
+      "title": "This week the rules for agent-initiated payments started to be written by industry groups",
+      "summary": "# This week the rules for agent-initiated payments started to be written by industry groups\nIn Asia Pacific, the Emerging Payments Association Asia launched a working group with HSBC to define standards and liability frameworks for agent payments, including direct engagement with",
+      "url": "https://www.linkedin.com/pulse/week-rules-agent-initiated-payments-started-written-groups-mcpherson-tiqae",
+      "topic": "agcom",
+      "region": "w",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m3d26b684",
+      "date": "2026-12-20",
+      "title": "When AI starts to transact: The legal architecture for agentic commerce | Freshfields",
+      "summary": "# 1. When AI starts to transact: The legal architecture for agentic commerce\n## APAC: Payments laws still assume a human payer\nThe commercial infrastructure for agentic commerce is live and scaling. Across the Asia-Pacific region (APAC), major banks and payment networks have comp",
+      "url": "https://www.freshfields.com/en/our-thinking/campaigns/2027-data-law-trends/when-ai-starts-to-transact-the-legal-architecture-for-agentic-commerce",
+      "topic": "agcom",
+      "region": "w",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mf2b0c1bc",
+      "date": "2026-12-20",
+      "title": "Data Trends 2027",
+      "summary": "# architecture for agentic commerce\n## What businesses need to know\n### APAC: Payments laws still assume a human payer\nThe commercial infrastructure for agentic commerce is live and scaling. Across the Asia-Pacific region (APAC), major banks and payment networks have completed li",
+      "url": "https://www.freshfields.com/globalassets/our-thinking/campaigns/2027-data-law-trends/data-trends-report-2027.pdf",
+      "topic": "agcom",
+      "region": "w",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m187b01cb",
+      "date": "2026-12-20",
+      "title": "Agentic Payments in Asia-Pacific | Mesh",
+      "summary": "# Agentic Payments in Asia-Pacific: Why Fragmentation Makes Interoperability the Foundation\n## Why Asia matters for agentic payments\n‍\n\nThe region's defining feature is diversity. National real-time payment systems, mobile wallets, super-apps and dense cross-border trade all sit ",
+      "url": "https://www.meshpay.com/blog/agentic-payments-asia-pacific",
+      "topic": "agmgmt",
+      "region": "w",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "me36e2388",
+      "date": "2026-12-20",
+      "title": "One AI Agent Running Your Bank's Frontline, No Hold Time",
+      "summary": "# No Humans, No Hold Time — Just One AI Agent Running Your Bank’s Frontline\n## Why This Matters for Emerging Markets\nIn geographies like Southeast Asia, Africa, or Latin America—where banking penetration is rising fast but human infrastructure is lacking—Agentic AI offers a leapf",
+      "url": "https://www.fluid.ai/blog/just-one-ai-agent-running-your-banks-frontline",
+      "topic": "agmgmt",
+      "region": "w",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m1c068c87",
+      "date": "2026-12-20",
+      "title": "AI agents, API or document upload: which way should lenders get borrower data?",
+      "summary": "Blog\n\n# AI agents, API or document upload: which way should lenders get borrower data?\n\nThree ways a lender can get a borrower's bank and administrative data in emerging markets: bank APIs, AI agents that retrieve it with the customer's consent, and document upload. What each nee",
+      "url": "https://sahlfinancial.com/blog/ai-agents-api-or-document-upload",
+      "topic": "agmgmt",
+      "region": "w",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mecdd171b",
+      "date": "2026-12-20",
+      "title": "AI Agents in Financial Services Market Size, Forecasts to 2033",
+      "summary": "# AI Agents in Financial Services Market Drivers and Opportunities\n## Rising Financial Fraud and Cyberthreats Are Driving the Adoption of AI Agents Across Banks and FinTech Platforms [...] \n\nAI agents also support microfinance, rural banking, and digital lending ecosystems, which",
+      "url": "https://m2squareconsultancy.com/reports/ai-agents-in-financial-services-market",
+      "topic": "agmgmt",
+      "region": "w",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m889b649e",
+      "date": "2026-12-20",
+      "title": "Medium",
+      "summary": "# Why Agentic AI Is Becoming Essential for Crypto Neo-Banking in Emerging and Mature Markets\n## What Additional Value Does Agentic AI Bring to White-Label Neo Banking?\nWhite-label neo banking platforms promise faster deployment and lower operational costs. Agentic automation acce",
+      "url": "https://antierofficial.medium.com/why-agentic-ai-is-becoming-essential-for-crypto-neo-banking-in-emerging-and-mature-markets-b99f4e90c98c",
+      "topic": "agmgmt",
+      "region": "w",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m0764c21c",
+      "date": "2026-12-20",
+      "title": "AI Agents in Finance: 7 Banking & Investment Use Cases | Neuwark",
+      "summary": "# The Future of AI Agents in Finance Beyond 2026\n- Automate increasingly complex workflows\n- Operate under standardized regulatory frameworks\n- Serve as core infrastructure rather than optional tools\n- Expand in emerging markets and digital banking ecosystems",
+      "url": "https://www.neuwark.com/blog/ai-agents-in-finance-7-real-world-banking-and-investment-use-cases-2026",
+      "topic": "agmgmt",
+      "region": "w",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m0f926f02",
+      "date": "2026-12-20",
+      "title": "AI Agents in Finance Market to Hit $6.53B by 2035",
+      "summary": "# Market Dynamics\n## OPPORTUNITY\nAs digital banking adoption expands across emerging economies with hundreds of millions of mobile banking users, AI agents are expected to play a critical role in delivering scalable financial advisory services.\n\n### CHALLENGE\n\n> High Implementati",
+      "url": "https://www.econmarketresearch.com/industry-report/ai-agents-in-financial-services-market",
+      "topic": "agmgmt",
+      "region": "w",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mf9af6093",
+      "date": "2026-12-20",
+      "title": "ЦФА: что это такое простыми словами и как это работает",
+      "summary": "ЦФА, или цифровые финансовые активы, это права на деньги или имущество, записанные не на бумаге, а в электронной базе данных особой платформы. Проще говоря, вы отдаёте деньги компании, а она обещает вернуть их с доходом или передать вам что-то ценное, например долю дохода, золото",
+      "url": "https://bankiclub.ru/investitsii/tsfa-tsifrovye-finansovye-aktivy-chto-eto-takoe",
+      "topic": "token",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "me5a3053b",
+      "date": "2026-12-20",
+      "title": "Zilant: новая платформа ЦФА - Цифровые Финансовые Активы",
+      "summary": "# \"Zilant: новая платформа для Цифровых Финансовых Активов\"\n## Zilant: новая платформа на рынке ЦФА\n- Настройка времени работы системы (времени возможности совершения значимых операций);\n- Присвоение номера при первичном размещении ЦП;\n- Просмотр информации о размещениях и выпуск",
+      "url": "https://xn--80a3bf.xn--p1ai/zilant-novaya-platforma-na-rynke-cfa.html",
+      "topic": "token",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mb60c2e6e",
+      "date": "2026-12-20",
+      "title": "ЦФА (RWA) платформа на базе искусственного интеллекта для токенизации и торговли цифровыми финансовыми активами (Real World Assets) российских компаний | РосМенеджмент",
+      "summary": "# ЦФА (RWA) платформа на базе ИИ для токенизации и торговли реальными активами (Real World Assets) российских компаний\n## Для бизнеса\nПривлекайте финансирование на развитие, выпуская и продавая ЦФА (Цифровые Финансовые Активы / Real World Assets), удостоверяющие права на доли в в",
+      "url": "https://ros.management",
+      "topic": "token",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m8a6d4552",
+      "date": "2026-12-20",
+      "title": "Платформа ЦФА Сбера стала доступна новым пользователям - Цифровые Финансовые Активы",
+      "summary": "# Платформа ЦФА Сбера стала доступна новым пользователям\n## Цифровая платформа Сбера открыла доступ юрлицам\nПрошлой весной Сбер стал оператором по выпуску цифровых активов. Эмиссия происходит с помощью алгоритма на блокчейне, контролирующего выполнение условий эмиссии. Платформа ",
+      "url": "https://xn--80a3bf.xn--p1ai/cfa-sber-launch.html",
+      "topic": "token",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m2722e865",
+      "date": "2026-12-20",
+      "title": "Универсальная платформа для ЦФА, УЦП и NFT - Цифровые Финансовые Активы",
+      "summary": "# Универсальная платформа для ЦФА, УЦП и NFT\n## Мастерчейн разработала единую платформу для токенов\n«Прототип платформы совмещает сразу несколько сущностей, предоставляя возможность эмитировать, реализовывать и управлять ЦФА, УЦП и NFT в едином интерфейсе. Платформу, которую мы р",
+      "url": "https://xn--80a3bf.xn--p1ai/cfa-masterchain-platforma.html",
+      "topic": "token",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mfdb0c4df",
+      "date": "2026-12-20",
+      "title": "Альфа-Банк организовал новое размещение цифровых финансовых активов группы «Аскона» | Forbes.ru",
+      "summary": "# Альфа-Банк организовал новое размещение цифровых финансовых активов группы «Аскона»\nА-Токен — крупнейшая платформа ЦФА в России. За 2025 год платформа реализовала 915 выпусков ЦФА (55% от общего количества размещений) и была признана лидером рынка по этому направлению по версии",
+      "url": "https://www.forbes.ru/novosti-kompaniy/562965-al-fa-bank-organizoval-novoe-razmesenie-cifrovyh-finansovyh-aktivov-gruppy-askona",
+      "topic": "token",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m505b4420",
+      "date": "2026-12-20",
+      "title": "ФИНАНСОВО-ПРАВОВОЕ РЕГУЛИРОВАНИЕ ТОКЕНИЗАЦИИ ПРОГРАММ ЛОЯЛЬНОСТИ ГОСУДАРСТВЕННЫХ, КОММЕРЧЕСКИХ И НЕКОММЕРЧЕСКИХ ОРГАНИЗАЦИЙ В РОССИЙСКОЙ ФЕДЕРАЦИИ – тема научной статьи по экономике и бизнесу читайте бесплатно текст научно-исследовательской работы в электронной библиотеке КиберЛенинка",
+      "summary": "# Аннотация научной статьи по экономике и бизнесу, автор научной работы — Зарипов Шамиль Ришатович\nактивное развитие цифровой экономики в Российской Федерации обуславливает трансформацию традиционных финансово-правовых институтов и одним из таких инновационных явлений выступает т",
+      "url": "https://cyberleninka.ru/article/n/finansovo-pravovoe-regulirovanie-tokenizatsii-programm-loyalnosti-gosudarstvennyh-kommercheskih-i-nekommercheskih-organizatsiy-v",
+      "topic": "token",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m21f5b4a6",
+      "date": "2026-12-20",
+      "title": "Возможности и ограничения токенизированных программ лояльности в мировой практике и на российском рынке — статья в электронной библиотеке",
+      "summary": "Возможности и ограничения токенизированных программ лояльности в мировой практике и на российском рынке - титульная страница\n\nКлючевые слова:\n\nпрограмма лояльности, криптовалюта, токены, сообщество бренда, лояльность потребителя\n\n#### Аннотация\n\nВ статье рассмотрены основные преи",
+      "url": "https://grebennikon.ru/article-7g6z.html",
+      "topic": "token",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m1ee92222",
+      "date": "2026-12-20",
+      "title": "Бургер Кинг Россия выпускает свои токены | Finance Magnates RU",
+      "summary": "Крупный разработчик блокчейн-платформ, компания Waves Platform, находит применение своей технологии не только в финансово-банковской сфере. Теперь свое решение провайдер интегрирует в сфере быстрого питания, а именно, поможет сети фастфуда Бургер Кинг Россия (Burger King Russia) ",
+      "url": "https://ru.financemagnates.com/burger-king-rossiya-vyipuskaet-svoi-tokenyi",
+      "topic": "token",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mf25fa1ef",
+      "date": "2026-12-20",
+      "title": "«Под блокчейн» бизнес-процессы придется радикально перестроить | Computerworld Россия | Издательство «Открытые системы»",
+      "summary": "# «Под блокчейн» бизнес-процессы придется радикально перестроить\nБлокчейн-платформа даст возможность создать программу с единой системой вознаграждения за лояльность. Абонент получает в рамках программы лояльности токены — от оператора или другого участника программы, скажем, роз",
+      "url": "https://www.osp.ru/cw/2018/03/13054000",
+      "topic": "token",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m033e1795",
+      "date": "2026-12-20",
+      "title": "Токенизация всего: как блокчейн меняет финансы и бизнес | ЦФА.РФ",
+      "summary": "Для российского рынка цифровых финансовых активов основным направлением становится развитие инфраструктуры и технологических решений, которые позволяют реализовать преимущества блокчейн-технологий и смарт-контрактов. Блокчейн обеспечивает высокий уровень безопасности и прозрачнос",
+      "url": "https://xn--80a3bf.xn--p1ai/chetvertaya-sessiya-konferencii-b-o-2025.html",
+      "topic": "token",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m06300088",
+      "date": "2026-12-20",
+      "title": "Андрей Михайлишин, ТПП РФ: Блокчейн и токенизация – как будет устроена финансовая система БРИКС",
+      "summary": "# Андрей Михайлишин, ТПП РФ: Блокчейн и токенизация – как будет устроена финансовая система БРИКС\nЯ выделил три ключевых тезиса, которые, на мой взгляд, определяют контуры будущей финансовой инфраструктуры БРИКС. Рассмотрим их последовательно.\n\nРасширение использования криптовалю",
+      "url": "https://www.cfo-russia.ru/stati?article=101400",
+      "topic": "token",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m118fa880",
+      "date": "2026-12-20",
+      "title": "ИИ-агенты займут 30% банковских взаимодействий к концу 2026 года — прогноз АФТ | ИИ в России | AXIOMA AI",
+      "summary": "Все новости ИИ в России\n\n# ИИ-агенты займут 30% банковских взаимодействий к концу 2026 года — прогноз АФТ\n\nАссоциация ФинТех (АФТ) прогнозирует: к концу 2026 года до 30% всех клиентских взаимодействий с российскими банками будут обрабатываться AI-агентами. Это сократит операционн",
+      "url": "https://axioma-ai.ru/ai-russia/russia-fintech-ai-agents-2026-banks-20260504",
+      "topic": "agmgmt",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "ma942dae7",
+      "date": "2026-12-20",
+      "title": "Российский финтех 2026: AI-агенты как следующий рубеж — банки уже используют ML в скоринге и антифроде | ИИ в России | AXIOMA AI",
+      "summary": "Все новости ИИ в России\n\n# Российский финтех 2026: AI-агенты как следующий рубеж — банки уже используют ML в скоринге и антифроде\n\nПо данным Ассоциации ФинТех и IT-World, в 2026 году российский финтех переходит от AI-инструментов к автономным AI-агентам. Сбербанк, Т-Банк, ВТБ и к",
+      "url": "https://axioma-ai.ru/ai-russia/russia-fintech-ai-agents-banking-antifraud-20260611",
+      "topic": "agmgmt",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m1e48c962",
+      "date": "2026-12-20",
+      "title": "Банк Синара внедрил ИИ-агентов в рамках пилотного проекта Ассоциации ФинТех",
+      "summary": "# Банк Синара внедрил ИИ-агентов в рамках пилотного проекта Ассоциации ФинТех\n«Мы видим огромный потенциал в применении ИИ-агентов для повышения эффективности и скорости разработки. Этот пилотный проект позволит нам на практике оценить возможности отечественных и открытых GPT-мод",
+      "url": "https://www.sinara-group.com/media/news/bank-sinara-vnedril-ii-agentov-v-ramkakh-pilotnogo-proekta-assotsiatsii-fintekh",
+      "topic": "agmgmt",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m11f82308",
+      "date": "2026-12-20",
+      "title": "ИИ-агенты в финансах: автоматизация банковских процессов",
+      "summary": "ИИ-агенты\n\n# ИИ-агенты в финансах: автоматизация банковских процессов\n\nАвтоматизация финансов без риска: сверки, документы, контроль лимитов и отчётность — с оглядкой на требования к данным.\n\nИИ-агенты в финансах: автоматизация банковских процессов\n\nВ банках и финтехе агенты авто",
+      "url": "https://blog.nurax.ai/ii-agenty-v-finansah-avtomatizaciya-bankovskih-processov",
+      "topic": "agmgmt",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mf7e31ffc",
+      "date": "2026-12-20",
+      "title": "ДОМ.РФ пропилотировал ИИ-агенты на базе российских моделей для автоматизации в финансовой сфере",
+      "summary": "# ДОМ.РФ пропилотировал применение российских ИИ-агентов в финсекторе\nНа площадке ассоциации «ФинТех» проведена первая широкомасштабная апробация применения ИИ-агентов на базе отечественных больших языковых моделей в финансовой сфере. ДОМ.РФ стал участником проекта и успешно проп",
+      "url": "https://www.kommersant.ru/doc/8380535",
+      "topic": "agmgmt",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mbfff0ed4",
+      "date": "2026-12-20",
+      "title": "ДОМ.РФ пропилотировал применение российских ИИ-агентов в финсекторе | Forbes.ru",
+      "summary": "Salute Speech\n\n# ДОМ.РФ пропилотировал применение российских ИИ-агентов в финсекторе\n\nНа площадке Ассоциации ФинТех проведена первая широкомасштабная апробация применения ИИ-агентов на базе отечественных больших языковых моделей в финансовой сфере. ДОМ.РФ стал участником проекта ",
+      "url": "https://www.forbes.ru/novosti-kompaniy/554412-dom-rf-propilotiroval-primenenie-rossijskih-ii-agentov-v-finsektore",
+      "topic": "agmgmt",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m129d1dc6",
+      "date": "2026-12-20",
+      "title": "Выпуск утилитарных цифровых прав (УЦП) | Институт корпоративного управления",
+      "summary": "# Выпуск утилитарных цифровых прав (УЦП)\n## Что такое утилитарные цифровые права\nУтилитарные цифровые права (УЦП) — это цифровые права, которые выпускаются и обращаются через инвестиционную платформу по Федеральному закону № 259-ФЗ от 02.08.2019 «О привлечении инвестиций с исполь",
+      "url": "https://jscicg.ru/services/vypusk-utilitarnykh-tsifrovykh-prav",
+      "topic": "reg",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m54294965",
+      "date": "2026-12-20",
+      "title": "Утилитарные цифровые права: что это такое и для чего нужны?",
+      "summary": "# Утилитарные цифровые права: что это такое и для чего нужны?\n## Что такое утилитарные цифровые права\nВ нем определены: правовая природа УЦП — как вида цифровых прав, отличного от ЦФА и цифровой валюты; порядок выпуска — только через операторов информационных систем, внесенных в ",
+      "url": "https://corpteh.moscow/utilitarnyye_tsifrovyye_prava_chto_eto_takoye_i_dlya_chego_nuzhny",
+      "topic": "token",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mf9acda68",
+      "date": "2026-12-20",
+      "title": "Утилитарные цифровые права (УЦП) | Азбука трейдера",
+      "summary": "# Какие бывают виды УЦП\nЗакон предусматривает три основных вида утилитарных цифровых прав:\n3. УЦП на результаты интеллектуальной деятельности или на право их использования в своих целях. Актуальны в том случае, когда инвестируемый вами объект занимается научными исследованиями ил",
+      "url": "https://www.azbukatreydera.ru/ucp.html",
+      "topic": "reg",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mf30d7a04",
+      "date": "2026-12-20",
+      "title": "Виды утилитарных цифровых прав",
+      "summary": "# Виды утилитарных цифровых прав\n## Разновидности УЦП [...] \n\nВыпуск подобных УЦП особенно востребован в оптовой торговле, аграрной сфере, строительных поставках, где важно заранее закрепить цены и объемы. На предоставление услуг Второй тип — УЦП на предоставление услуг. Эти прав",
+      "url": "https://corpteh.moscow/vidy_utilitarnykh_tsifrovykh_prav",
+      "topic": "agmgmt",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mcd0b7b8d",
+      "date": "2026-12-20",
+      "title": "Наши статьи | Институт Корпоративных Технологий",
+      "summary": "# Преимущества и недостатки утилитарных цифровых прав\n## Что такое УЦП\nУтилитарные цифровые права ФЗ определены в Гражданском кодексе РФ и регулируются специальными нормативными актами, включая закон о цифровых правах. В отличие от цифровых финансовых активов, которые чаще связан",
+      "url": "https://ikt-gik.ru/blog/preimushchestva-i-nedostatki-utilitarnykh-tsifrovykh-prav",
+      "topic": "reg",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m6c2213f4",
+      "date": "2026-12-20",
+      "title": "ПАМЯТКА ОРГАНАМ МЕСТНОГО САМОУПРАВЛЕНИЯ ЧЕЛЯБИНСКОЙ ОБЛАСТИ",
+      "summary": "# и о внесении изменений в отдельные законодательные акты Российской Федерации»\n## 1. ПОНЯТИЯ И ОПРЕДЕЛЕНИЯ\n### 2. ЦИФРОВЫЕ ФИНАНСОВЫЕ АКТИВЫ И УТИЛИТАРНЫЕ ЦИФРОВЫЕ ПРАВА\nАналогом вторых -утилитарные цифровые права (далее -УЦП), к которым относятся: право на получение интеллектуа",
+      "url": "https://dshi3miass.ru/f/pamyatka-po-polozheniyam-fz-ot-31072020-g-no-259.pdf",
+      "topic": "token",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mb2eade5e",
+      "date": "2026-12-20",
+      "title": "Как ЦБ улучшает регулирование рынка ЦФА - Цифровые Финансовые Активы",
+      "summary": "# Какие меры предпринимает ЦБ для совершенствования регулирования рынка ЦФА\nдобавление раздела о правилах оформления ЦФА в залог и передачи прав требования без смены владельца. Кроме того, планируется разработать механизмы использования ЦФА в качестве залогового обеспечения по ра",
+      "url": "https://xn--80a3bf.xn--p1ai/cb-mery-po-regulirovaniyu-rynka-cfa.html",
+      "topic": "token",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "mca4fc568",
+      "date": "2026-12-20",
+      "title": "Презентация PowerPoint",
+      "summary": "# рынок, новые возможности\n## Цифровые финансовые активы (ЦФА)\nНа настоящий момент-наиболее подробно регулируемый вид цифровых прав. ЦФА включают в себя цифровые права, удостоверяющие денежные требования, права по эмиссионным ценным бумагам или права участия в капитале непубличны",
+      "url": "https://www.o2consult.com/upload/medialibrary/alert-22-07-2026.pdf",
+      "topic": "token",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m174d8437",
+      "date": "2026-12-20",
+      "title": "ПРАВОВОЕ РЕГУЛИРОВАНИЕ ВЫПУСКА ЦИФРОВЫХ ФИНАНСОВЫХ АКТИВОВ – тема научной статьи по праву читайте бесплатно текст научно-исследовательской работы в электронной библиотеке КиберЛенинка",
+      "summary": "# ПРАВОВОЕ РЕГУЛИРОВАНИЕ ВЫПУСКА ЦИФРОВЫХ ФИНАНСОВЫХ АКТИВОВ Текст научной статьи по специальности «Право»\n## Текст научной работы на тему «ПРАВОВОЕ РЕГУЛИРОВАНИЕ ВЫПУСКА ЦИФРОВЫХ ФИНАНСОВЫХ АКТИВОВ»\nЦентральный Банк России (далее - Банк России) определяет ЦФА как цифровые права,",
+      "url": "https://cyberleninka.ru/article/n/pravovoe-regulirovanie-vypuska-tsifrovyh-finansovyh-aktivov",
+      "topic": "token",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m5fff46cf",
+      "date": "2026-12-20",
+      "title": "ЦБ РФ намерен выработать подходы к регулированию при вложении банков в цифровые права",
+      "summary": "# ЦБ РФ намерен выработать подходы к регулированию при вложении банков в цифровые права\nВ ЦБ отметили, что действующее банковское регулирование (например, при определении капитала и кредитного риска) не содержит понятия ЦФА, УЦП или цифровые права и не регламентирует порядок опре",
+      "url": "https://tass.ru/ekonomika/16699745",
+      "topic": "reg",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m4c7c23bb",
+      "date": "2026-12-20",
+      "title": "Цифровые финансовые активы в России: правовой режим, налоги и судебная практика",
+      "summary": "# Цифровые финансовые активы\n## Нормативная база регулирования ЦФА\n- Федеральный закон № 259-ФЗ;\n- Гражданский кодекс РФ (ст. 141.1, 128, 309, 421 и др.);\n- Федеральный закон от 02.08.2019 № 259-ФЗ в части инвестиционных платформ;\n- нормативные акты Банка России, регулирующие дея",
+      "url": "https://suvorov.legal/tsifrovye-finansovye-aktivy",
+      "topic": "reg",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m84498da6",
+      "date": "2026-12-20",
+      "title": "Цифровые финансовые активы (ЦФА): что это, виды и как работают | Ликбез инвестора | Золотой Запас",
+      "summary": "# Что такое цифровые финансовые активы (ЦФА)\n## Правовая база ЦФА в России\nКлючевой регулятор рынка — Банк России. Он ведет реестры операторов информационных систем и операторов обмена ЦФА, утверждает требования к их капиталу и внутреннему контролю, определяет, какие выпуски дост",
+      "url": "https://www.zolotoy-zapas.ru/why-gold-coins/chto-takoe-cifrovye-finansovye-aktivy",
+      "topic": "token",
+      "region": "ru",
+      "source_type": "industry",
+      "entity_type": "материал",
+      "saved": false
+    },
+    {
+      "id": "m2125b8ee",
       "date": "2026-12-19",
-      "title": "Agentic Commerce | CDP.com",
-      "summary": "Agentic commerce is buying conducted by software agents, from both directions: on the customer’s side, AI agents discover, evaluate, and increasingly purchase on the customer’s behalf; on the merchant’s side, autonomous agents adjust pricing, merchandising, promotions, and post-p",
-      "url": "https://cdp.com/glossary/agentic-commerce",
+      "title": "Agentic Commerce: How AI Agents Buy for Customers (2026",
+      "summary": "# What Is Agentic Commerce?\nAgentic commerce refers to an approach to digital commerce where AI agents can do product research, product comparisons, price and policy evaluation, recommend a course of action, and, more importantly, carry out transactional actions on behalf of the ",
+      "url": "https://almcorp.com/agentic-commerce-how-ai-agents-are-now-shopping-comparing-and-buying-for-customers",
       "topic": "agcom",
       "region": "g",
       "source_type": "industry",
@@ -375,30 +1335,6 @@
       "saved": false
     },
     {
-      "id": "m02deaafc",
-      "date": "2026-12-19",
-      "title": "Understanding the Tokenization of Real-World Assets (RWA) | PPTX",
-      "summary": "- 4\\. Defining RWA Tokenization Real-worldassets refer to tangible assets with intrinsic value, such as real estate, art, commodities, or even private equity. Tokenization, in this context, is the process of converting these physical assets into digital tokens, each representing ",
-      "url": "https://www.slideshare.net/slideshow/understanding-the-tokenization-of-real-world-assets-rwa/273195777",
-      "topic": "token",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mf577f64f",
-      "date": "2026-12-19",
-      "title": "Real-World Asset (RWA) Tokenization Definition",
-      "summary": "# What is Real-World Asset (RWA) Tokenization?\nThis involves issuing a blockchain-based digital token (often a security token or a tokenized fund share) that is cryptographically linked to the economic value and legal rights of the underlying asset. The core mechanism involves us",
-      "url": "https://chainscorelabs.com/glossary/institutional-defi-and-rwa-architecture/institutional-liquidity-and-settlement/real-world-asset-rwa-tokenization",
-      "topic": "token",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
       "id": "m4f351bd4",
       "date": "2026-12-19",
       "title": "RWA Tokenization: Complete Guide to Real World Asset Tokenomics | Tokenomics.com",
@@ -411,144 +1347,12 @@
       "saved": false
     },
     {
-      "id": "m395a4628",
-      "date": "2026-12-19",
-      "title": "RWA Tokenization - Real-World Assets Explained [year]",
-      "summary": "# What Is RWA Tokenization, and How Does It Work?\n## Tokenizing Real-World Assets\n### The Tokenization Process\nTokenizing a real-world asset involves key processes that ensure proper representation of value and ownership. The procedure is as follows:\n\nAsset Acquisition and Custod",
-      "url": "https://dailyforex.com/forex-articles/rwa-tokenization/232463",
-      "topic": "token",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m07f83338",
-      "date": "2026-12-19",
-      "title": "Real-World Assets (RWA) Tokenization, Meaning, Benefits, Types",
-      "summary": "# Types of Real-World Assets (RWA) Being Tokenized\n  - Physical assets like real estate, gold, oil, and other commodities are increasingly being tokenized.\n  - In this case, the actual asset is stored securely offline (off-chain), while tokens on the blockchain represent ownershi",
-      "url": "https://vajiramandravi.com/current-affairs/real-world-assets-rwa-tokenization",
-      "topic": "token",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mcb4b29a9",
-      "date": "2026-12-19",
-      "title": "What Is Know Your Agent (KYA)? AI Agent Verification | Socure",
-      "summary": "# What is know your agent (KYA)? How to verify AI agents\n## The Four Questions KYA Must Verify\n| Question | What answers it | Evidence without a credential | What Agent Credential adds |\n|---|---|---|---|\n| Is it an agent? | Agent Detection | Device, network, and behavioral signa",
-      "url": "https://www.socure.com/blog/know-your-agent",
-      "topic": "kya",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m71d4781d",
-      "date": "2026-12-19",
-      "title": "How Know Your Agent (KYA) Verification Works",
-      "summary": "- Know Your Agent (KYA) verifies AI agent identities, permissions, and behavior to help prevent unauthorized actions and fraud.\n- Unlike traditional KYC, which focuses on human identity, KYA requires continuous verification throughout an agent’s activity.\n- Cryptographic signatur",
-      "url": "https://indatalabs.com/blog/know-your-agent-ai",
-      "topic": "kya",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
       "id": "m0c4abe09",
       "date": "2026-12-19",
       "title": "Know Your Agent (KYA) Verification for AI Agents | Baselayer",
       "summary": "# Know Your Agent (KYA): verify every AI agent before it transacts\n## Trust that travels with every agent action.\n### Part of Baselayer’s Agentic Identity Suite.\n#### INTELLIGENCE LAYER\n\n#### Verified business context for agents.\n\nBusiness verification dashboard showing a KYB rat",
       "url": "https://baselayer.com/know-your-agent",
       "topic": "kya",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mab340559",
-      "date": "2026-12-19",
-      "title": "Agent Verification (KYA) for AI Agents | Trulioo",
-      "summary": "# Verify AI Agents and What They’re Authorized to Do\nTrulioo's Know Your Agent (KYA) program verifies the business behind an AI agent, fingerprints the agent's code, and records what the agent is authorized to do. The result is a verifiable Digital Agent Passport — complete with ",
-      "url": "https://www.trulioo.com/products/kya-verification",
-      "topic": "kya",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mdf2d63f3",
-      "date": "2026-12-19",
-      "title": "Know Your Agent (KYA) Guide: Verifying AI Agents",
-      "summary": "# Key takeaways\n- KYA is a practice, not a standard. The term is vendor-driven and has no agreed definition; build it from standard building blocks and avoid locking into one proprietary agent identity.\n- Verify four things, separately. Who operates the agent, which agent instanc",
-      "url": "https://nhimg.org/know-your-agent-guide",
-      "topic": "kya",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m5cf8318f",
-      "date": "2026-12-19",
-      "title": "Know Your Agent (KYA): Definition | Meelo",
-      "summary": "# Know Your Agent (KYA): verifying agents, mandated agents and intermediaries\nMin\n\n•\n\n03.08.2026\n\nIn short: Know Your Agent (KYA) refers to the verification of the agents, mandated agents and intermediaries who act on behalf of a third party: distributors, brokers, introducers, m",
-      "url": "https://contact@getmeelo.com/en/articles-blogs/know-your-agent-definition",
-      "topic": "kya",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mecc38773",
-      "date": "2026-12-19",
-      "title": "AP2 and x402 - AP2 - Agent Payments Protocol Documentation",
-      "summary": "# AP2 and x402¶\n## Payment Agnosticism and Future-Proof Design¶\nAP2 is an open, interoperable protocol specifically engineered to enable AI agents to securely interact and complete payments autonomously. A core principle of AP2 is its payment-method-agnostic and future-proof desi",
-      "url": "https://ap2-protocol.org/topics/ap2-and-x402",
-      "topic": "agcom",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m17e51402",
-      "date": "2026-12-19",
-      "title": "x402 vs AP2: differences & adoption",
-      "summary": "# x402 vs Agent Payments Protocol (AP2)\nAP2 and x402 stack across authorization and settlement: AP2 `v0.2` signs user Checkout Mandate and Payment Mandate SD-JWTs, whereas x402 settles inline requests via `PAYMENT-REQUIRED`, `PAYMENT-SIGNATURE`, and `POST /settle`. [\\[4\\]](#ref-4",
-      "url": "https://agenticweb.wiki/compare/x402-vs-ap2",
-      "topic": "agcom",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m15133857",
-      "date": "2026-12-19",
-      "title": "AP2 vs x402: How Do AI Agents Pay?",
-      "summary": "Two open protocols answer them. AP2, the Agent Payments Protocol started by Google, answers the first: it produces signed, verifiable evidence of what the user approved. x402, created by Coinbase, answers the second: it lets a client pay for a resource over HTTP, with a 402 respo",
-      "url": "https://www.edenai.co/post/ap2-vs-x402-ai-agent-payments",
-      "topic": "agcom",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mc7bbca23",
-      "date": "2026-12-19",
-      "title": "AP2 x402: 5 AI Agent Payments Shifts - agentpaytrend.com",
-      "summary": "# AP2 x402: 5 AI Agent Payments Shifts\n- AP2 decomposes a user’s intent into three cryptographic contracts: `Intent Mandate`, `Cart Mandate`, and `Payment Mandate`.\n- x402 embeds payment requirements and signatures directly into HTTP response headers, settling USDC per API call.\n",
-      "url": "https://agentpaytrend.com/ap2-x402-ai-agent-payments-shifts",
-      "topic": "agcom",
       "region": "g",
       "source_type": "industry",
       "entity_type": "материал",
@@ -591,42 +1395,6 @@
       "saved": false
     },
     {
-      "id": "mfc7225ff",
-      "date": "2026-12-19",
-      "title": "Agentic AI Governance - Framework, Playbook, Best Practices",
-      "summary": "# Agentic AI governance: turning policy into evidence about every agent\n## What an agentic AI governance framework covers\n### Policies written as rules you can test\nGovernance has to turn each obligation into a rule that an agent’s behavior can be checked against, with the scope ",
-      "url": "https://www.vijil.ai/learn/agentic-ai-governance",
-      "topic": "agmgmt",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mc1e0bf0d",
-      "date": "2026-12-19",
-      "title": "What are the core components of an AI agent governance framework?",
-      "summary": "# What are the core components of an AI agent governance framework?\nAcross the frameworks enterprises are actually adopting, five components keep showing up:\n- A responsible-AI policy foundation: the principles and risk appetite that everything else enforces.\n- A centralized agen",
-      "url": "https://www.linkedin.com/pulse/what-core-components-ai-agent-governance-framework-atul-yadav-tjejc",
-      "topic": "agmgmt",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mb7c3fbac",
-      "date": "2026-12-19",
-      "title": "ai agent governance: frameworks for responsible agents",
-      "summary": "# Ai Agent Governance: Frameworks for Responsible Agents\n## Core components of an ai agent governance framework\nCore components include policy definitions that set acceptable behaviors, privacy constraints, and escalation paths; risk management that identifies threats like data l",
-      "url": "https://ai-agent-ops.com/ai-agent-basics/ai-agent-governance",
-      "topic": "agmgmt",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
       "id": "m06b62c78",
       "date": "2026-12-19",
       "title": "OpenBox | The Trust Layer for Enterprise AI",
@@ -639,204 +1407,12 @@
       "saved": false
     },
     {
-      "id": "m770509d9",
-      "date": "2026-12-19",
-      "title": "AI Agent Governance Framework | Encryption Consulting",
-      "summary": "# AI Agent Governance Framework: Identity, Authorization, Policy, and Accountability\nThis piece lays out a complete AI agent governance framework built on eight concrete components: defined roles, a complete agent inventory, owner mapping, approval thresholds, privileged action c",
-      "url": "https://www.encryptionconsulting.com/ai-agent-governance-framework",
-      "topic": "agmgmt",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m003ddbbb",
-      "date": "2026-12-19",
-      "title": "How Blockchain Is Transforming Customer Loyalty Programs | Webopedia",
-      "summary": "While effective, traditional loyalty programs come with clear limitations. Points often expire, redemption options are restricted, and even the most loyal customers remain locked into a single company’s ecosystem.\n\nBlockchain technology is beginning to challenge this model. By in",
-      "url": "https://www.webopedia.com/crypto-gambling/casinos/guides/tokenized-customer-loyalty-programs-explained",
-      "topic": "agmgmt",
-      "region": "w",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m9739ed90",
-      "date": "2026-12-19",
-      "title": "What is a Tokenized Loyalty Economy in Web3 - FinanceFeeds",
-      "summary": "# Key Takeaways\n- Tokenized loyalty uses blockchain instead of traditional point systems.\n- Rewards are issued as digital tokens stored in wallets.\n- Users gain real ownership of their loyalty assets.\n- Smart contracts automate earning and redemption rules.\n- Tokens can unlock pe",
-      "url": "https://financefeeds.com/what-is-a-tokenized-loyalty-economy-in-web3",
-      "topic": "token",
-      "region": "w",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m54561906",
-      "date": "2026-12-19",
-      "title": "Tokenized loyalty programs: Unlock 2025's Growth",
-      "summary": "# Why Brands Are Rethinking Customer Rewards\nTokenized loyalty programs are converting traditional points into digital assets on a blockchain. Instead of siloed rewards that expire, customers get tokens they truly own, can trade, and use across multiple brands. This shift gives c",
-      "url": "https://avanti3.com/tokenized-loyalty-programs-guide",
-      "topic": "token",
-      "region": "w",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m9e30f3bf",
-      "date": "2026-12-19",
-      "title": "Blockchain in Loyalty Programs: Tokenized Cashback with Instant Liquidity",
-      "summary": "# The Challenge: Stagnant Cashback is a Costly Liability\nInstead of issuing proprietary 'points,' you issue a branded, digital asset—a loyalty token—on a secure, public blockchain. This transforms a static liability into a dynamic, programmable asset. Key technical enablers inclu",
-      "url": "https://chainscorelabs.com/en/use-cases/e-commerce-and-web3-payment-gateways/loyalty-and-rewards-tokenization/tokenized-cashback-with-instant-liquidity",
-      "topic": "token",
-      "region": "w",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m5b453e5e",
-      "date": "2026-12-19",
-      "title": "How Top Brands Use Blockchain Advertising: Real Results from 2025",
-      "summary": "# How Top Brands Use Blockchain Advertising: Real Results from 2025\n## Loyalty Programs with Tokenized Rewards\n### Loyyal’s Blockchain-as-a-Service for loyalty tracking\nLoyyal uses Hyperledger Fabric blockchain to create what they call the “Internet of Loyalty®”. This enables con",
-      "url": "https://www.connectmediaagency.com/blockchain-advertising",
-      "topic": "token",
-      "region": "w",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m39dc3d78",
-      "date": "2026-12-19",
-      "title": "Loyalty Programs on the Blockchain: Tokenized Rewards",
-      "summary": "# Blockchain infrastructure for loyalty systems\n## Token standards and protocol selection\nChoosing between ERC-20, ERC-721, or ERC-1155 isn’t technical trivia. It shapes what your program can do. ERC-20 tokens work well for fungible loyalty points where every token is identical. ",
-      "url": "https://www.jasminedirectory.com/blog/loyalty-programs-on-the-blockchain-tokenized-rewards",
-      "topic": "token",
-      "region": "w",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mabf5ff76",
-      "date": "2026-12-19",
-      "title": "RWA Tokenization 2025 — Real‑World Asset Trends and the Future of Tokenized Finance",
-      "summary": "# RWA Tokenization 2025 — Real‑World Asset Trends and the Future of Tokenized Finance\n* Real estate is sometimes called the best example of tokenization, although it is still very new, with a market value of less than $1 billion worldwide. But experimental programs in Dubai and S",
-      "url": "https://www.publish0x.com/tokenization-rwa/rwa-tokenization-2025-real-world-asset-trends-and-the-future-xvpwxzj",
-      "topic": "token",
-      "region": "w",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m264bfa74",
-      "date": "2026-12-19",
-      "title": "Asset Tokenization Platform | Blocsys",
-      "summary": "# Asset Tokenization Platform\n## End-to-End Blockchain-Powered Tokenization\n#### Compliant Security Token Issuance\n\nConverts ownership of real-world assets — commercial real estate, private equity, infrastructure, private credit, and commodities — into fully compliant ERC-3643 se",
-      "url": "https://blocsys.com/asset-tokenization-platform",
-      "topic": "token",
-      "region": "w",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mb7b25ec9",
-      "date": "2026-12-19",
-      "title": "RWA Tokenization Use Cases in 2026: Transforming Real-World Assets Through Blockchain: By Sukhchain Singh",
-      "summary": "From tokenized U.S. Treasury bills and fractionalized real estate to private credit, commodities, and intellectual property, blockchain-based asset tokenization is reshaping how value is issued, traded, settled, and managed worldwide.\n\nAs regulatory frameworks mature across regio",
-      "url": "https://www.finextra.com/blogposting/31693/rwa-tokenization-use-cases-in-2026-transforming-real-world-assets-through-blockchain",
-      "topic": "token",
-      "region": "w",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "me9b614f1",
-      "date": "2026-12-19",
-      "title": "Real-World Asset Tokenization: Regulation, Liquidity And Institutional Adoption » Dubai Crypto Insider",
-      "summary": "# Real-World Asset Tokenization 2026\nThe question today is not “Can we tokenize assets?” but “Can we operationalize and scale them in regulated markets?”\n| Jurisdiction | Approach | Focus |\n|---|---|---|\n| UAE | Activity-based | Market conduct + custody |\n| EU | Securities-based ",
-      "url": "https://dubaicryptoinsider.com/real-world-asset-tokenization-2026",
-      "topic": "token",
-      "region": "w",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m6b5e028e",
-      "date": "2026-12-19",
-      "title": "Tokenization Regulations: US, EU vs UAE-Singapore Corridor",
-      "summary": "# Key Takeaways\n- No single leader dominates tokenization regulation in 2026—the US, EU, and UAE–Singapore corridor each controls different aspects of the global ecosystem.\n- The EU (via MiCA) leads in structured, compliance-first frameworks, while the US drives innovation but fa",
-      "url": "https://www.solulab.com/tokenization-regulation-us-eu-uae-singapore",
-      "topic": "reg",
-      "region": "w",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
       "id": "m8d670ce3",
       "date": "2026-12-19",
       "title": "Six Leading Jurisdictions for Tokenized Real World Assets in 2025",
       "summary": "#### Key Takeaways\n* Singapore, UAE, Hong Kong, Switzerland, the EU and the United States are considered among the most active jurisdictions for real world asset tokenization.\n* Regulatory clarity remains a primary driver for tokenized real-world asset (RWA) adoption, and framewo",
       "url": "https://www.investax.io/blog/leading-jurisdictions-for-tokenized-real-world-assets",
       "topic": "token",
-      "region": "w",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m60fc2971",
-      "date": "2026-12-19",
-      "title": "Agentic payments in the Middle East, Asia and Europe | AgntPymt",
-      "summary": "# Asia: begin with a specific Singapore workflow\nMAS publishes the Payment Services Act framework, licensing guidance and notices for payment service providers. Map the proposed activity and each provider’s role against the relevant requirements before making claims about availab",
-      "url": "https://agntpymt.com/blog/agentic-payments-middle-east-asia-europe",
-      "topic": "agmgmt",
-      "region": "w",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "ma187c5e8",
-      "date": "2026-12-19",
-      "title": "EPAA starts work on agentic commerce rules | Agentic Finance",
-      "summary": "Regulation & Policy\n\n# An Asia payments group starts writing rules for agentic commerce\n\nA 12-month working group across six Asian markets aims at policy recommendations for an APEC submission in 2027.\n\n· 1 min read · Source: CFOtech Australia (opens in a new tab)\n\nThe Agentic Ca",
-      "url": "https://agentic-finance.live/live/news/epaa-agentic-commerce-working-group",
-      "topic": "agcom",
-      "region": "w",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m3d26b684",
-      "date": "2026-12-19",
-      "title": "When AI starts to transact: The legal architecture for agentic commerce | Freshfields",
-      "summary": "# 1. When AI starts to transact: The legal architecture for agentic commerce\n## APAC: Payments laws still assume a human payer\nThe commercial infrastructure for agentic commerce is live and scaling. Across the Asia-Pacific region (APAC), major banks and payment networks have comp",
-      "url": "https://www.freshfields.com/en/our-thinking/campaigns/2027-data-law-trends/when-ai-starts-to-transact-the-legal-architecture-for-agentic-commerce",
-      "topic": "agcom",
-      "region": "w",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mf2b0c1bc",
-      "date": "2026-12-19",
-      "title": "Data Trends 2027",
-      "summary": "# architecture for agentic commerce\n## What businesses need to know\n### APAC: Payments laws still assume a human payer\nThe commercial infrastructure for agentic commerce is live and scaling. Across the Asia-Pacific region (APAC), major banks and payment networks have completed li",
-      "url": "https://www.freshfields.com/globalassets/our-thinking/campaigns/2027-data-law-trends/data-trends-report-2027.pdf",
-      "topic": "agcom",
       "region": "w",
       "source_type": "industry",
       "entity_type": "материал",
@@ -867,47 +1443,11 @@
       "saved": false
     },
     {
-      "id": "me36e2388",
-      "date": "2026-12-19",
-      "title": "One AI Agent Running Your Bank's Frontline, No Hold Time",
-      "summary": "# No Humans, No Hold Time — Just One AI Agent Running Your Bank’s Frontline\n## Why This Matters for Emerging Markets\nIn geographies like Southeast Asia, Africa, or Latin America—where banking penetration is rising fast but human infrastructure is lacking—Agentic AI offers a leapf",
-      "url": "https://www.fluid.ai/blog/just-one-ai-agent-running-your-banks-frontline",
-      "topic": "agmgmt",
-      "region": "w",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
       "id": "m7955ffe7",
       "date": "2026-12-19",
       "title": "How Conversational AI Agents are Transforming Lending",
       "summary": "# From Loan Applications to Collections: How Conversational AI Agents Are Disrupting Lending\n## The Current State of Lending: Challenges and Opportunities\nIn emerging markets across APAC, the Middle East, and Latin America, these challenges are particularly acute. Banks and finan",
       "url": "https://www.gupshup.io/resources/blog/loan-processing-ai-agent",
-      "topic": "agmgmt",
-      "region": "w",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mecdd171b",
-      "date": "2026-12-19",
-      "title": "AI Agents in Financial Services Market Size, Forecasts to 2033",
-      "summary": "# AI Agents in Financial Services Market Drivers and Opportunities\n## Rising Financial Fraud and Cyberthreats Are Driving the Adoption of AI Agents Across Banks and FinTech Platforms [...] \n\nAI agents also support microfinance, rural banking, and digital lending ecosystems, which",
-      "url": "https://m2squareconsultancy.com/reports/ai-agents-in-financial-services-market",
-      "topic": "agmgmt",
-      "region": "w",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m889b649e",
-      "date": "2026-12-19",
-      "title": "Medium",
-      "summary": "# Why Agentic AI Is Becoming Essential for Crypto Neo-Banking in Emerging and Mature Markets\n## What Additional Value Does Agentic AI Bring to White-Label Neo Banking?\nWhite-label neo banking platforms promise faster deployment and lower operational costs. Agentic automation acce",
-      "url": "https://antierofficial.medium.com/why-agentic-ai-is-becoming-essential-for-crypto-neo-banking-in-emerging-and-mature-markets-b99f4e90c98c",
       "topic": "agmgmt",
       "region": "w",
       "source_type": "industry",
@@ -922,114 +1462,6 @@
       "url": "https://neuwark.com/blog/ai-agents-in-finance-7-real-world-banking-and-investment-use-cases-2026",
       "topic": "agmgmt",
       "region": "w",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m0f926f02",
-      "date": "2026-12-19",
-      "title": "AI Agents in Finance Market to Hit $6.53B by 2035",
-      "summary": "# Market Dynamics\n## OPPORTUNITY\nAs digital banking adoption expands across emerging economies with hundreds of millions of mobile banking users, AI agents are expected to play a critical role in delivering scalable financial advisory services.\n\n### CHALLENGE\n\n> High Implementati",
-      "url": "https://www.econmarketresearch.com/industry-report/ai-agents-in-financial-services-market",
-      "topic": "agmgmt",
-      "region": "w",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mf9af6093",
-      "date": "2026-12-19",
-      "title": "ЦФА: что это такое простыми словами и как это работает",
-      "summary": "ЦФА, или цифровые финансовые активы, это права на деньги или имущество, записанные не на бумаге, а в электронной базе данных особой платформы. Проще говоря, вы отдаёте деньги компании, а она обещает вернуть их с доходом или передать вам что-то ценное, например долю дохода, золото",
-      "url": "https://bankiclub.ru/investitsii/tsfa-tsifrovye-finansovye-aktivy-chto-eto-takoe",
-      "topic": "token",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "me5a3053b",
-      "date": "2026-12-19",
-      "title": "Zilant: новая платформа ЦФА - Цифровые Финансовые Активы",
-      "summary": "# \"Zilant: новая платформа для Цифровых Финансовых Активов\"\n## Zilant: новая платформа на рынке ЦФА\n- Настройка времени работы системы (времени возможности совершения значимых операций);\n- Присвоение номера при первичном размещении ЦП;\n- Просмотр информации о размещениях и выпуск",
-      "url": "https://xn--80a3bf.xn--p1ai/zilant-novaya-platforma-na-rynke-cfa.html",
-      "topic": "token",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mb60c2e6e",
-      "date": "2026-12-19",
-      "title": "ЦФА (RWA) платформа на базе искусственного интеллекта для токенизации и торговли цифровыми финансовыми активами (Real World Assets) российских компаний | РосМенеджмент",
-      "summary": "# ЦФА (RWA) платформа на базе ИИ для токенизации и торговли реальными активами (Real World Assets) российских компаний\n## Для бизнеса\nПривлекайте финансирование на развитие, выпуская и продавая ЦФА (Цифровые Финансовые Активы / Real World Assets), удостоверяющие права на доли в в",
-      "url": "https://ros.management",
-      "topic": "token",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m8a6d4552",
-      "date": "2026-12-19",
-      "title": "Платформа ЦФА Сбера стала доступна новым пользователям - Цифровые Финансовые Активы",
-      "summary": "# Платформа ЦФА Сбера стала доступна новым пользователям\n## Цифровая платформа Сбера открыла доступ юрлицам\nПрошлой весной Сбер стал оператором по выпуску цифровых активов. Эмиссия происходит с помощью алгоритма на блокчейне, контролирующего выполнение условий эмиссии. Платформа ",
-      "url": "https://xn--80a3bf.xn--p1ai/cfa-sber-launch.html",
-      "topic": "token",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m2722e865",
-      "date": "2026-12-19",
-      "title": "Универсальная платформа для ЦФА, УЦП и NFT - Цифровые Финансовые Активы",
-      "summary": "# Универсальная платформа для ЦФА, УЦП и NFT\n## Мастерчейн разработала единую платформу для токенов\n«Прототип платформы совмещает сразу несколько сущностей, предоставляя возможность эмитировать, реализовывать и управлять ЦФА, УЦП и NFT в едином интерфейсе. Платформу, которую мы р",
-      "url": "https://xn--80a3bf.xn--p1ai/cfa-masterchain-platforma.html",
-      "topic": "token",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mfdb0c4df",
-      "date": "2026-12-19",
-      "title": "Альфа-Банк организовал новое размещение цифровых финансовых активов группы «Аскона» | Forbes.ru",
-      "summary": "# Альфа-Банк организовал новое размещение цифровых финансовых активов группы «Аскона»\nА-Токен — крупнейшая платформа ЦФА в России. За 2025 год платформа реализовала 915 выпусков ЦФА (55% от общего количества размещений) и была признана лидером рынка по этому направлению по версии",
-      "url": "https://www.forbes.ru/novosti-kompaniy/562965-al-fa-bank-organizoval-novoe-razmesenie-cifrovyh-finansovyh-aktivov-gruppy-askona",
-      "topic": "token",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m505b4420",
-      "date": "2026-12-19",
-      "title": "ФИНАНСОВО-ПРАВОВОЕ РЕГУЛИРОВАНИЕ ТОКЕНИЗАЦИИ ПРОГРАММ ЛОЯЛЬНОСТИ ГОСУДАРСТВЕННЫХ, КОММЕРЧЕСКИХ И НЕКОММЕРЧЕСКИХ ОРГАНИЗАЦИЙ В РОССИЙСКОЙ ФЕДЕРАЦИИ – тема научной статьи по экономике и бизнесу читайте бесплатно текст научно-исследовательской работы в электронной библиотеке КиберЛенинка",
-      "summary": "# Аннотация научной статьи по экономике и бизнесу, автор научной работы — Зарипов Шамиль Ришатович\nактивное развитие цифровой экономики в Российской Федерации обуславливает трансформацию традиционных финансово-правовых институтов и одним из таких инновационных явлений выступает т",
-      "url": "https://cyberleninka.ru/article/n/finansovo-pravovoe-regulirovanie-tokenizatsii-programm-loyalnosti-gosudarstvennyh-kommercheskih-i-nekommercheskih-organizatsiy-v",
-      "topic": "token",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m1ee92222",
-      "date": "2026-12-19",
-      "title": "Бургер Кинг Россия выпускает свои токены | Finance Magnates RU",
-      "summary": "Крупный разработчик блокчейн-платформ, компания Waves Platform, находит применение своей технологии не только в финансово-банковской сфере. Теперь свое решение провайдер интегрирует в сфере быстрого питания, а именно, поможет сети фастфуда Бургер Кинг Россия (Burger King Russia) ",
-      "url": "https://ru.financemagnates.com/burger-king-rossiya-vyipuskaet-svoi-tokenyi",
-      "topic": "token",
-      "region": "ru",
       "source_type": "industry",
       "entity_type": "материал",
       "saved": false
@@ -1059,216 +1491,12 @@
       "saved": false
     },
     {
-      "id": "mf25fa1ef",
-      "date": "2026-12-19",
-      "title": "«Под блокчейн» бизнес-процессы придется радикально перестроить | Computerworld Россия | Издательство «Открытые системы»",
-      "summary": "# «Под блокчейн» бизнес-процессы придется радикально перестроить\nБлокчейн-платформа даст возможность создать программу с единой системой вознаграждения за лояльность. Абонент получает в рамках программы лояльности токены — от оператора или другого участника программы, скажем, роз",
-      "url": "https://www.osp.ru/cw/2018/03/13054000",
-      "topic": "token",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m033e1795",
-      "date": "2026-12-19",
-      "title": "Токенизация всего: как блокчейн меняет финансы и бизнес | ЦФА.РФ",
-      "summary": "Для российского рынка цифровых финансовых активов основным направлением становится развитие инфраструктуры и технологических решений, которые позволяют реализовать преимущества блокчейн-технологий и смарт-контрактов. Блокчейн обеспечивает высокий уровень безопасности и прозрачнос",
-      "url": "https://xn--80a3bf.xn--p1ai/chetvertaya-sessiya-konferencii-b-o-2025.html",
-      "topic": "token",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m118fa880",
-      "date": "2026-12-19",
-      "title": "ИИ-агенты займут 30% банковских взаимодействий к концу 2026 года — прогноз АФТ | ИИ в России | AXIOMA AI",
-      "summary": "Все новости ИИ в России\n\n# ИИ-агенты займут 30% банковских взаимодействий к концу 2026 года — прогноз АФТ\n\nАссоциация ФинТех (АФТ) прогнозирует: к концу 2026 года до 30% всех клиентских взаимодействий с российскими банками будут обрабатываться AI-агентами. Это сократит операционн",
-      "url": "https://axioma-ai.ru/ai-russia/russia-fintech-ai-agents-2026-banks-20260504",
-      "topic": "agmgmt",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "ma942dae7",
-      "date": "2026-12-19",
-      "title": "Российский финтех 2026: AI-агенты как следующий рубеж — банки уже используют ML в скоринге и антифроде | ИИ в России | AXIOMA AI",
-      "summary": "Все новости ИИ в России\n\n# Российский финтех 2026: AI-агенты как следующий рубеж — банки уже используют ML в скоринге и антифроде\n\nПо данным Ассоциации ФинТех и IT-World, в 2026 году российский финтех переходит от AI-инструментов к автономным AI-агентам. Сбербанк, Т-Банк, ВТБ и к",
-      "url": "https://axioma-ai.ru/ai-russia/russia-fintech-ai-agents-banking-antifraud-20260611",
-      "topic": "agmgmt",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m1e48c962",
-      "date": "2026-12-19",
-      "title": "Банк Синара внедрил ИИ-агентов в рамках пилотного проекта Ассоциации ФинТех",
-      "summary": "# Банк Синара внедрил ИИ-агентов в рамках пилотного проекта Ассоциации ФинТех\n«Мы видим огромный потенциал в применении ИИ-агентов для повышения эффективности и скорости разработки. Этот пилотный проект позволит нам на практике оценить возможности отечественных и открытых GPT-мод",
-      "url": "https://www.sinara-group.com/media/news/bank-sinara-vnedril-ii-agentov-v-ramkakh-pilotnogo-proekta-assotsiatsii-fintekh",
-      "topic": "agmgmt",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m11f82308",
-      "date": "2026-12-19",
-      "title": "ИИ-агенты в финансах: автоматизация банковских процессов",
-      "summary": "ИИ-агенты\n\n# ИИ-агенты в финансах: автоматизация банковских процессов\n\nАвтоматизация финансов без риска: сверки, документы, контроль лимитов и отчётность — с оглядкой на требования к данным.\n\nИИ-агенты в финансах: автоматизация банковских процессов\n\nВ банках и финтехе агенты авто",
-      "url": "https://blog.nurax.ai/ii-agenty-v-finansah-avtomatizaciya-bankovskih-processov",
-      "topic": "agmgmt",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mf7e31ffc",
-      "date": "2026-12-19",
-      "title": "ДОМ.РФ пропилотировал ИИ-агенты на базе российских моделей для автоматизации в финансовой сфере",
-      "summary": "# ДОМ.РФ пропилотировал применение российских ИИ-агентов в финсекторе\nВ ходе пилота в Банке ДОМ.РФ (входит в группу компаний ДОМ.РФ) были охвачены такие сценарии, как автоматизация документооборота и контроль качества клиентского сервиса. Например, одно из ИИ-решений помогало про",
-      "url": "https://www.kommersant.ru/doc/8380535",
-      "topic": "agmgmt",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mbfff0ed4",
-      "date": "2026-12-19",
-      "title": "ДОМ.РФ пропилотировал применение российских ИИ-агентов в финсекторе",
-      "summary": "# ДОМ.РФ пропилотировал применение российских ИИ-агентов в финсекторе\nНа площадке Ассоциации ФинТех проведена первая широкомасштабная апробация применения ИИ-агентов на базе отечественных больших языковых моделей в финансовой сфере. ДОМ.РФ стал участником проекта и успешно пропил",
-      "url": "https://www.forbes.ru/novosti-kompaniy/554412-dom-rf-propilotiroval-primenenie-rossijskih-ii-agentov-v-finsektore",
-      "topic": "agmgmt",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m129d1dc6",
-      "date": "2026-12-19",
-      "title": "Выпуск утилитарных цифровых прав (УЦП) | Институт корпоративного управления",
-      "summary": "# Выпуск утилитарных цифровых прав (УЦП)\n## Что такое утилитарные цифровые права\nУтилитарные цифровые права (УЦП) — это цифровые права, которые выпускаются и обращаются через инвестиционную платформу по Федеральному закону № 259-ФЗ от 02.08.2019 «О привлечении инвестиций с исполь",
-      "url": "https://jscicg.ru/services/vypusk-utilitarnykh-tsifrovykh-prav",
-      "topic": "reg",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m54294965",
-      "date": "2026-12-19",
-      "title": "Утилитарные цифровые права: что это такое и для чего нужны?",
-      "summary": "# Утилитарные цифровые права: что это такое и для чего нужны?\n## Что такое утилитарные цифровые права\nВ нем определены: правовая природа УЦП — как вида цифровых прав, отличного от ЦФА и цифровой валюты; порядок выпуска — только через операторов информационных систем, внесенных в ",
-      "url": "https://corpteh.moscow/utilitarnyye_tsifrovyye_prava_chto_eto_takoye_i_dlya_chego_nuzhny",
-      "topic": "token",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mf9acda68",
-      "date": "2026-12-19",
-      "title": "Утилитарные цифровые права (УЦП) | Азбука трейдера",
-      "summary": "# Какие бывают виды УЦП\nЗакон предусматривает три основных вида утилитарных цифровых прав:\n3. УЦП на результаты интеллектуальной деятельности или на право их использования в своих целях. Актуальны в том случае, когда инвестируемый вами объект занимается научными исследованиями ил",
-      "url": "https://www.azbukatreydera.ru/ucp.html",
-      "topic": "reg",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mf30d7a04",
-      "date": "2026-12-19",
-      "title": "Виды утилитарных цифровых прав",
-      "summary": "# Виды утилитарных цифровых прав\n## Разновидности УЦП [...] \n\nВыпуск подобных УЦП особенно востребован в оптовой торговле, аграрной сфере, строительных поставках, где важно заранее закрепить цены и объемы. На предоставление услуг Второй тип — УЦП на предоставление услуг. Эти прав",
-      "url": "https://corpteh.moscow/vidy_utilitarnykh_tsifrovykh_prav",
-      "topic": "agmgmt",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mcd0b7b8d",
-      "date": "2026-12-19",
-      "title": "Наши статьи | Институт Корпоративных Технологий",
-      "summary": "# Преимущества и недостатки утилитарных цифровых прав\n## Что такое УЦП\nУтилитарные цифровые права ФЗ определены в Гражданском кодексе РФ и регулируются специальными нормативными актами, включая закон о цифровых правах. В отличие от цифровых финансовых активов, которые чаще связан",
-      "url": "https://ikt-gik.ru/blog/preimushchestva-i-nedostatki-utilitarnykh-tsifrovykh-prav",
-      "topic": "reg",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
       "id": "m080dbf15",
       "date": "2026-12-19",
       "title": "Как работают утилитарные цифровые права",
       "summary": "# Как работают утилитарные цифровые права\n## Что такое цифровые права и УЦП\nУЦП предоставляют их владельцу право требовать от эмитента совершения конкретных действий: передачи определенного товара; оказания услуги; выполнения работы; предоставления результата интеллектуальной дея",
       "url": "https://corpteh.moscow/kak_rabotayut_utilitarnyye_tsifrovyye_prava",
       "topic": "agmgmt",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mb2eade5e",
-      "date": "2026-12-19",
-      "title": "Как ЦБ улучшает регулирование рынка ЦФА - Цифровые Финансовые Активы",
-      "summary": "# Какие меры предпринимает ЦБ для совершенствования регулирования рынка ЦФА\nдобавление раздела о правилах оформления ЦФА в залог и передачи прав требования без смены владельца. Кроме того, планируется разработать механизмы использования ЦФА в качестве залогового обеспечения по ра",
-      "url": "https://xn--80a3bf.xn--p1ai/cb-mery-po-regulirovaniyu-rynka-cfa.html",
-      "topic": "token",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mca4fc568",
-      "date": "2026-12-19",
-      "title": "Презентация PowerPoint",
-      "summary": "# рынок, новые возможности\n## Цифровые финансовые активы (ЦФА)\nНа настоящий момент-наиболее подробно регулируемый вид цифровых прав. ЦФА включают в себя цифровые права, удостоверяющие денежные требования, права по эмиссионным ценным бумагам или права участия в капитале непубличны",
-      "url": "https://www.o2consult.com/upload/medialibrary/alert-22-07-2026.pdf",
-      "topic": "token",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m174d8437",
-      "date": "2026-12-19",
-      "title": "ПРАВОВОЕ РЕГУЛИРОВАНИЕ ВЫПУСКА ЦИФРОВЫХ ФИНАНСОВЫХ АКТИВОВ – тема научной статьи по праву читайте бесплатно текст научно-исследовательской работы в электронной библиотеке КиберЛенинка",
-      "summary": "# ПРАВОВОЕ РЕГУЛИРОВАНИЕ ВЫПУСКА ЦИФРОВЫХ ФИНАНСОВЫХ АКТИВОВ Текст научной статьи по специальности «Право»\n## Текст научной работы на тему «ПРАВОВОЕ РЕГУЛИРОВАНИЕ ВЫПУСКА ЦИФРОВЫХ ФИНАНСОВЫХ АКТИВОВ»\nЦентральный Банк России (далее - Банк России) определяет ЦФА как цифровые права,",
-      "url": "https://cyberleninka.ru/article/n/pravovoe-regulirovanie-vypuska-tsifrovyh-finansovyh-aktivov",
-      "topic": "token",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m5fff46cf",
-      "date": "2026-12-19",
-      "title": "ЦБ РФ намерен выработать подходы к регулированию при вложении банков в цифровые права",
-      "summary": "# ЦБ РФ намерен выработать подходы к регулированию при вложении банков в цифровые права\nВ ЦБ отметили, что действующее банковское регулирование (например, при определении капитала и кредитного риска) не содержит понятия ЦФА, УЦП или цифровые права и не регламентирует порядок опре",
-      "url": "https://tass.ru/ekonomika/16699745",
-      "topic": "reg",
       "region": "ru",
       "source_type": "industry",
       "entity_type": "материал",
@@ -1287,36 +1515,12 @@
       "saved": false
     },
     {
-      "id": "m4c7c23bb",
-      "date": "2026-12-19",
-      "title": "Цифровые финансовые активы в России: правовой режим, налоги и судебная практика",
-      "summary": "# Цифровые финансовые активы\n## Нормативная база регулирования ЦФА\n- Федеральный закон № 259-ФЗ;\n- Гражданский кодекс РФ (ст. 141.1, 128, 309, 421 и др.);\n- Федеральный закон от 02.08.2019 № 259-ФЗ в части инвестиционных платформ;\n- нормативные акты Банка России, регулирующие дея",
-      "url": "https://suvorov.legal/tsifrovye-finansovye-aktivy",
-      "topic": "reg",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
       "id": "me94a8f99",
       "date": "2026-12-18",
       "title": "The Tokenization of Real-World Assets (RWAs)",
       "summary": "# How Does RWA Tokenization Work?\nFirst, they have to figure out what you want to tokenize. While it can be anything, it shouldn’t be _anything_. The company finds a real-world asset that has value and could benefit from tokenization and exposure on the blockchain. This could var",
       "url": "https://securitize.io/learn/blog/the-tokenization-of-real-world-assets",
       "topic": "token",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mf77bf43a",
-      "date": "2026-12-18",
-      "title": "Know Your Agent (KYA): A Verification Framework for AI Agents - Very",
-      "summary": "# Know Your Agent (KYA): A Verification Framework for AI Agents\n## What is Know Your Agent (KYA)?\nWhile traditional identity systems focus on validating human identities, KYA focuses on establishing trust, accountability, and authorization for AI agents operating on behalf of use",
-      "url": "https://very.org/blog/kya-know-your-agent",
-      "topic": "kya",
       "region": "g",
       "source_type": "industry",
       "entity_type": "материал",
@@ -1419,18 +1623,6 @@
       "saved": false
     },
     {
-      "id": "m26991e0c",
-      "date": "2026-12-18",
-      "title": "AI Agent Governance Framework | Alignbase Blog",
-      "summary": "# AI Agent Governance Framework\n## AI Agent Governance Framework at a Glance\n1. Charter, scope, and decision rights\n2. Agent inventory, ownership, and classification\n3. Identity, authorization, and delegated authority\n4. Context, Skills, Memory, and data governance\n5. Tool, actio",
-      "url": "https://alignbase.com/blogs/ai-agent-governance-framework",
-      "topic": "agmgmt",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
       "id": "m0c98f287",
       "date": "2026-12-18",
       "title": "AI Agent Governance Framework: 2026 Enterprise Guide",
@@ -1467,18 +1659,6 @@
       "saved": false
     },
     {
-      "id": "m18b4d4e2",
-      "date": "2026-12-18",
-      "title": "Real World Asset Tokenization: What and Why in 2026 | CoinIQ | CoinIQ",
-      "summary": "# Real World Asset Tokenization: What It Is, Why It's Exploding, and What to Watch in 2026\n## Why Is RWA Tokenization Growing So Fast?\nRegulatory clarity improving in key jurisdictions. The EU's MiCA framework, updates to U.S. securities guidance, and progressive approaches in Si",
-      "url": "https://www.coiniq.io/posts/real-world-asset-tokenization-what-it-is-why-its-exploding-and-what-to-watch-in-2026",
-      "topic": "token",
-      "region": "w",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
       "id": "m9d2ec7c9",
       "date": "2026-12-18",
       "title": "EPAA Launches AI & Agentic Payments Working Group Across APAC",
@@ -1496,30 +1676,6 @@
       "title": "HSBC joins Asia AI payments group on liability rules",
       "summary": "# HSBC joins Asia AI payments group on liability rules\nIndustry participants are trying to address a gap in existing payment rules. Across much of the Asia Pacific, current frameworks do not clearly define who is responsible when an AI agent makes a payment outside its mandate, h",
       "url": "https://cfotech.asia/story/hsbc-joins-asia-ai-payments-group-on-liability-rules",
-      "topic": "agmgmt",
-      "region": "w",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m187b01cb",
-      "date": "2026-12-18",
-      "title": "Agentic Payments in Asia-Pacific | Mesh",
-      "summary": "# Agentic Payments in Asia-Pacific: Why Fragmentation Makes Interoperability the Foundation\n## Why Asia matters for agentic payments\n‍\n\nThe region's defining feature is diversity. National real-time payment systems, mobile wallets, super-apps and dense cross-border trade all sit ",
-      "url": "https://www.meshpay.com/blog/agentic-payments-asia-pacific",
-      "topic": "agmgmt",
-      "region": "w",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m0764c21c",
-      "date": "2026-12-18",
-      "title": "AI Agents in Finance: 7 Banking & Investment Use Cases | Neuwark",
-      "summary": "# The Future of AI Agents in Finance Beyond 2026\n- Automate increasingly complex workflows\n- Operate under standardized regulatory frameworks\n- Serve as core infrastructure rather than optional tools\n- Expand in emerging markets and digital banking ecosystems",
-      "url": "https://www.neuwark.com/blog/ai-agents-in-finance-7-real-world-banking-and-investment-use-cases-2026",
       "topic": "agmgmt",
       "region": "w",
       "source_type": "industry",
@@ -1580,18 +1736,6 @@
       "title": "ТОКЕОН – платформа цифровых активов",
       "summary": "# Токеон – место, где создаются цифровые активы\n## Токеон в цифрах\nИнвесторы получают гарантированные выплаты в течение всего срока обращения активов или единовременную выплату в дату погашения\n\nС плавающей доходностью\n\nДоход инвесторов зависит от наступления определенного событи",
       "url": "https://tokeon.ru",
-      "topic": "token",
-      "region": "ru",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m21f5b4a6",
-      "date": "2026-12-18",
-      "title": "Возможности и ограничения токенизированных программ лояльности в мировой практике и на российском рынке — статья в электронной библиотеке",
-      "summary": "Возможности и ограничения токенизированных программ лояльности в мировой практике и на российском рынке - титульная страница\n\nКлючевые слова:\n\nпрограмма лояльности, криптовалюта, токены, сообщество бренда, лояльность потребителя\n\n#### Аннотация\n\nВ статье рассмотрены основные преи",
-      "url": "https://grebennikon.ru/article-7g6z.html",
       "topic": "token",
       "region": "ru",
       "source_type": "industry",
@@ -2175,18 +2319,6 @@
       "saved": false
     },
     {
-      "id": "m8dddbeb8",
-      "date": "2026-12-16",
-      "title": "AI Agent Governance Framework for Operations",
-      "summary": "# AI Agent Governance Framework for Business Operations\n## What is an AI agent governance framework?\nAn AI agent governance framework is the operating model for AI systems that learn, generate content, make decisions, or take action. It defines policies, roles, controls, monitori",
-      "url": "https://cogniver.com/insights/ai-agent-governance-framework",
-      "topic": "agmgmt",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
       "id": "m81325a96",
       "date": "2026-12-16",
       "title": "Blockchain Loyalty Programs | Chainlink",
@@ -2480,18 +2612,6 @@
       "title": "What Is Agentic Commerce? How AI Agents Are Reshaping Retail in 2026",
       "summary": "TLDR: What is agentic commerce?\n\nIt’s a model where AI agents act on a consumer’s behalf (browsing, comparing, and purchasing) without requiring manual input at every step. Unlike traditional e-commerce, which puts every decision in the shopper’s hands, agentic systems make conte",
       "url": "https://www.fyresite.com/what-is-agentic-commerce-how-ai-agents-are-reshaping-retail",
-      "topic": "agcom",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m0b54137d",
-      "date": "2026-12-16",
-      "title": "What Is Agentic Commerce? Definition & Examples | Swap",
-      "summary": "Glossary\n\n# Agentic Commerce\n\nAgentic commerce is a model of online retail in which AI agents act on behalf of shoppers and brands - discovering products, comparing options, negotiating, and completing purchases autonomously. Instead of a person browsing a storefront, an agent tr",
-      "url": "https://www.swap-commerce.com/glossary/agentic-commerce",
       "topic": "agcom",
       "region": "g",
       "source_type": "industry",
@@ -4179,18 +4299,6 @@
       "saved": false
     },
     {
-      "id": "m989e6b3b",
-      "date": "2026-12-09",
-      "title": "Google's Agent Payments Protocol (AP2) Explained",
-      "summary": "# Google's Agent Payments Protocol (AP2): How v0.2 Works\n## Payment-method agnostic, with a card-first reality\n### Where x402 fits\nCrypto support came through a separate piece: the A2A x402 extension, now at google-agentic-commerce/a2a-x402, which Google's 2025 announcement said ",
-      "url": "https://cryptocadet.io/guides/agent-payments-protocol-google",
-      "topic": "agcom",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
       "id": "m2eaca25f",
       "date": "2026-12-09",
       "title": "Medium",
@@ -4981,114 +5089,6 @@
       "source_type": "industry",
       "entity_type": "материал",
       "saved": false
-    },
-    {
-      "id": "m3d4356d4",
-      "date": "2026-12-03",
-      "title": "What is Agentic Commerce? | Tymoo",
-      "summary": "The defining characteristic is agency. AI agents don't just respond to queries or surface options. Intelligent agents act on the user's behalf through multi-step tasks of reasoning and action. These AI agents research, compare, evaluate trade-offs, and increasingly complete purch",
-      "url": "https://tymoo.ai/blog/what-is-agentic-commerce",
-      "topic": "agcom",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mf326e3ce",
-      "date": "2026-12-03",
-      "title": "Agentic Commerce: How AI Agents Buy and Sell for Customers",
-      "summary": "These agents analyze supplier data, evaluate pricing models, and automatically initiate negotiations using pre-approved parameters. Once conditions are met, the agent finalizes the order and triggers payments. Enterprises can use agent orchestration platforms to manage hundreds o",
-      "url": "https://www.bluetickconsultants.com/agentic-commerce-how-ai-agents-will-buy-and-sell-for-your-customers",
-      "topic": "agcom",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m6e547227",
-      "date": "2026-12-03",
-      "title": "What is Agentic Commerce? The Future of AI-Powered Shopping - Omakase.ai Blog",
-      "summary": "Agentic commerce represents a revolutionary shopping model where intelligent, autonomous AI agents act as personal shoppers for consumers or procurement agents for businesses. According to Mirakl’s analysis, these AI agents autonomously search for products, compare options, and e",
-      "url": "https://www.omakase.ai/blog/articles/what-is-agentic-commerce-the-future-of-ai-powered-shopping",
-      "topic": "agcom",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "mb54664fa",
-      "date": "2026-12-03",
-      "title": "What Is RWA Tokenization? A Definitive Guide",
-      "summary": "RWA tokenization (real-world asset tokenization) is the process of issuing a digital token on a blockchain that represents ownership of an asset that exists off the chain, such as a US Treasury bill, a bar of gold, a private credit loan, or a share of stock. The token is the sett",
-      "url": "https://allium.so/blog/what-is-rwa-tokenization-a-definitive-guide",
-      "topic": "token",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "ma7f911e2",
-      "date": "2026-12-03",
-      "title": "What Is RWA Tokenization? A Comprehensive Guide To Real-World Assets And Tokenization",
-      "summary": "RWA tokenization is the process of converting ownership rights to real-world assets into digital tokens on a blockchain. These real-world assets can be anything with inherent value:\n\n- Tangible assets: Real estate, precious metals (gold, silver), commodities (oil, wheat), art, co",
-      "url": "https://blog.huma.finance/what-is-rwa-tokenization-how-real-world-assets-are-shaping-the-future-of-finance",
-      "topic": "token",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "me59fe6b9",
-      "date": "2026-12-03",
-      "title": "How Does RWA Tokenization Turn Illiquid Real-World Assets Into Tradable Digital Tokens?",
-      "summary": "RWA tokenization transforms the financial landscape by turning traditionally illiquid real-world assets into tradable digital tokens. Through careful asset valuation, legal structuring, smart contract automation, and secondary market trading, previously inaccessible or cumbersome",
-      "url": "https://apsense.com/article/877450-how-does-rwa-tokenization-turn-illiquid-real-world-assets-into-tradable.html",
-      "topic": "token",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m4ac72bd3",
-      "date": "2026-12-03",
-      "title": "What is Know Your Agent (KYA)? Guide to verifying AI agents | Incode",
-      "summary": "| Stage | Question it answers | Typical signals | Risk if skipped |\n ---  --- |\n| 1. Identify | Is this an agent, and which one? | Agent declarations, signed requests, and behavioral and device signals | Agents can pass as humans |\n| 2. Bind | Who is accountable for it? | Verifie",
-      "url": "https://www.incode.com/reports-guides/what-is-know-your-agent",
-      "topic": "kya",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m4d6560a4",
-      "date": "2026-12-03",
-      "title": "Agentic Payment Protocols 2026: AP2 vs x402 vs ACP vs MPP | NomadX",
-      "summary": "AP2 is an authorization protocol; x402 is a settlement protocol. AP2 (Agent Payments Protocol) defines how an agent proves it had a human's permission to spend - the cryptographic mandate, the intent, the spending limits. x402 defines how the money actually moves: an HTTP 402 res",
-      "url": "https://ledgers.ae/agentic-payment-protocols-ap2-vs-x402-vs-acp-vs-mpp",
-      "topic": "agcom",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
-    },
-    {
-      "id": "m7c6118ad",
-      "date": "2026-12-03",
-      "title": "AP2: Google's Agent Payments Protocol",
-      "summary": "AP2 is rail-neutral by design, and Google shipped it with a crypto payments path. The A2A x402 extension connects AP2 to onchain settlement, building on the x402 payment standard for agent commerce. In practice this lets an agent settle a purchase with a stablecoin transfer while",
-      "url": "https://www.allium.so/blog/ap2-googles-agent-payments-protocol",
-      "topic": "agcom",
-      "region": "g",
-      "source_type": "industry",
-      "entity_type": "материал",
-      "saved": false
     }
   ],
   "watchlist": [
@@ -5100,7 +5100,7 @@
       ],
       "status": "растёт",
       "signal": "BUIDL: +фонды",
-      "date": "2026-12-19"
+      "date": "2026-12-20"
     },
     {
       "name": "Ripple",
@@ -5111,7 +5111,7 @@
       ],
       "status": "растёт",
       "signal": "RWA на XRPL",
-      "date": "2026-12-19"
+      "date": "2026-12-20"
     },
     {
       "name": "Coinbase",
@@ -5121,7 +5121,7 @@
       ],
       "status": "растёт",
       "signal": "x402 → Linux Foundation",
-      "date": "2026-12-19"
+      "date": "2026-12-20"
     },
     {
       "name": "Skyfire",
@@ -5131,7 +5131,7 @@
       ],
       "status": "новое",
       "signal": "раунд $8,5M · KYA",
-      "date": "2026-12-19"
+      "date": "2026-12-20"
     },
     {
       "name": "Visa / Mastercard",
@@ -5141,7 +5141,7 @@
       ],
       "status": "активен",
       "signal": "агентные платежи",
-      "date": "2026-12-19"
+      "date": "2026-12-20"
     },
     {
       "name": "Google (AP2)",
@@ -5151,7 +5151,7 @@
       ],
       "status": "активен",
       "signal": "x402 как рельс",
-      "date": "2026-12-19"
+      "date": "2026-12-20"
     },
     {
       "name": "Сбер",
@@ -5162,7 +5162,7 @@
       ],
       "status": "стабильно",
       "signal": "ЦФА + ИИ-ассистент",
-      "date": "2026-12-19"
+      "date": "2026-12-20"
     },
     {
       "name": "Т-Банк",
@@ -5173,7 +5173,7 @@
       ],
       "status": "активен",
       "signal": "лояльность + ИИ",
-      "date": "2026-12-19"
+      "date": "2026-12-20"
     },
     {
       "name": "Атомайз",
@@ -5183,7 +5183,7 @@
       ],
       "status": "растёт",
       "signal": "ЦФА-платформа",
-      "date": "2026-12-19"
+      "date": "2026-12-20"
     },
     {
       "name": "Яндекс",
@@ -5193,7 +5193,7 @@
       ],
       "status": "активен",
       "signal": "ИИ-агенты",
-      "date": "2026-12-19"
+      "date": "2026-12-20"
     },
     {
       "name": "МТС Финтех",
@@ -5204,7 +5204,7 @@
       ],
       "status": "наш",
       "signal": "токен-лояльность + агент",
-      "date": "2026-12-19"
+      "date": "2026-12-20"
     }
   ],
   "radar": []
